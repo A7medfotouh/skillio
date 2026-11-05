@@ -1,0 +1,6 @@
+@Skillio.Api_HostAddress = http://localhost:5189
+
+GET {{Skillio.Api_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###

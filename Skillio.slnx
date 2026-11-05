@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Skillio.Api/Skillio.Api.csproj" />
+  <Project Path="Skillio.Data/Skillio.Data.csproj" />
+  <Project Path="Skillio.Services/Skillio.Services.csproj" />
+  <Project Path="Skillio.Tests/Skillio.Tests.csproj" />
+</Solution>
