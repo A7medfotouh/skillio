@@ -37,7 +37,7 @@ function Navbar() {
 
           <div className="navbar-actions">
             <Link to="/login" className="navbar-login">
-              دخول
+             سجّل دخولك
             </Link>
 
             <Link to="/signup" className="navbar-signup">
@@ -61,7 +61,7 @@ function Navbar() {
         </div>
       </header>
 
-      <div className="navbar-decoration" />
+      
     </>
   );
 }
