@@ -1,16 +1,12 @@
-
 import Navbar from "../components/shared/Navbar";
+import Hero from "../components/landing/Hero";
 
 function Landing() {
   return (
     <>
       <Navbar />
-
       <main>
-        <section className="landing-placeholder">
-          <h1>Welcome to Skillio</h1>
-          <p>دليلك لتراكات البرمجة والتعلم مع زمايلك.</p>
-        </section>
+        <Hero />
       </main>
     </>
   );
