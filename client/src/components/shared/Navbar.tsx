@@ -19,8 +19,10 @@ function Navbar() {
         <nav className={`navbar-links ${menuOpen ? "active" : ""}`}>
           <Link to="/" onClick={closeMenu}>الرئيسية</Link>
           <Link to="/tracks" onClick={closeMenu}>التراكات</Link>
-          <a href="#how-it-works" onClick={closeMenu}>إزاي بنشتغل؟</a>
+         <Link to="/Howweworks" onClick={closeMenu}> إزاي بنشتغل؟</Link>
           <Link to="/groups" onClick={closeMenu}>المجتمع</Link>
+          <Link to="/chooseyourtrack" onClick={closeMenu}>اختبر شغفك</Link>
+
         </nav>
 
         <div className="navbar-actions">
