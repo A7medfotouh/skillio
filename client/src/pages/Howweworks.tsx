@@ -1,6 +1,6 @@
 
+
 import { Link } from "react-router";
-import Navbar from "../components/shared/Navbar";
 import "./Howweworks.css";
 
 const steps = [
@@ -53,9 +53,7 @@ const steps = [
 
 function HowWeWork() {
   return (
-    <div className="how-page">
-      <Navbar />
-
+    <div className="how-we-work-page">
       <main>
         {/* Hero Section */}
         <section className="how-hero">

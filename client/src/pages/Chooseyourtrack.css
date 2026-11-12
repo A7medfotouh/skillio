@@ -360,3 +360,36 @@
     font-size: 55px;
   }
 }
+
+.quiz-navigation {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+.quiz-navigation .quiz-submit,
+.quiz-navigation .quiz-reset {
+  min-width: 130px;
+}
+
+.quiz-navigation .quiz-reset:disabled {
+  opacity: 0.4;
+  cursor: not-allowed;
+}
+
+.quiz-navigation .quiz-submit:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+@media (max-width: 600px) {
+  .quiz-navigation {
+    gap: 10px;
+  }
+
+  .quiz-navigation button {
+    flex: 1;
+  }
+}

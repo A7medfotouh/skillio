@@ -1,11 +1,20 @@
+
 import { useState } from "react";
 import { Link } from "react-router";
-import Navbar from "../components/shared/Navbar";
 import "./Chooseyourtrack.css";
 
 type TrackId = "web" | "mobile" | "ai" | "data" | "cyber";
 
-const tracks = {
+const tracks: Record<
+  TrackId,
+  {
+    name: string;
+    subtitle: string;
+    icon: string;
+    description: string;
+    route: string;
+  }
+> = {
   web: {
     name: "Web Development",
     subtitle: "تصميم وتطوير مواقع الويب",
@@ -124,16 +133,32 @@ const questions = [
 function ChooseYourTrack() {
   const [answers, setAnswers] = useState<Record<number, string>>({});
   const [showResult, setShowResult] = useState(false);
+  const [currentQuestion, setCurrentQuestion] = useState(0);
 
   const answeredCount = Object.keys(answers).length;
   const progress = (answeredCount / questions.length) * 100;
 
-  const handleAnswer = (questionIndex: number, optionId: string) => {
+  const handleAnswer = (optionId: string) => {
     setAnswers((previous) => ({
       ...previous,
-      [questionIndex]: optionId,
+      [currentQuestion]: optionId,
     }));
-    setShowResult(false);
+  };
+
+  const handleNext = () => {
+    if (!answers[currentQuestion]) return;
+
+    if (currentQuestion < questions.length - 1) {
+      setCurrentQuestion((previous) => previous + 1);
+    } else {
+      setShowResult(true);
+    }
+  };
+
+  const handlePrevious = () => {
+    if (currentQuestion > 0) {
+      setCurrentQuestion((previous) => previous - 1);
+    }
   };
 
   const calculateResults = () => {
@@ -159,7 +184,9 @@ function ChooseYourTrack() {
       .map(([id, score]) => ({
         id,
         score,
-        percentage: Math.round((score / (questions.length * 2)) * 100),
+        percentage: Math.round(
+          (score / (questions.length * 2)) * 100
+        ),
       }))
       .sort((a, b) => b.score - a.score);
   };
@@ -170,17 +197,19 @@ function ChooseYourTrack() {
   const resetQuiz = () => {
     setAnswers({});
     setShowResult(false);
+    setCurrentQuestion(0);
   };
 
   return (
     <div className="choose-track-page">
-      <Navbar />
-
       <main className="choose-track-main">
         {!showResult ? (
           <div className="quiz-card">
+
             <div className="quiz-header">
-              <span className="quiz-badge">SKILLIO CAREER FINDER</span>
+              <span className="quiz-badge">
+                SKILLIO CAREER FINDER
+              </span>
 
               <h1>
                 اكتشف التراك <span>المناسب ليك</span>
@@ -195,6 +224,7 @@ function ChooseYourTrack() {
             <div className="quiz-progress">
               <div className="progress-info">
                 <span>تقدمك في الاختبار</span>
+
                 <span>
                   {answeredCount} / {questions.length}
                 </span>
@@ -209,61 +239,88 @@ function ChooseYourTrack() {
             </div>
 
             <div className="questions-list">
-              {questions.map((question, index) => (
-                <section className="quiz-question" key={index}>
-                  <div className="question-heading">
-                    <span className="question-number">
-                      {String(index + 1).padStart(2, "0")}
-                    </span>
+              <section
+                className="quiz-question"
+                key={currentQuestion}
+              >
+                <div className="question-heading">
+                  <span className="question-number">
+                    {String(currentQuestion + 1).padStart(2, "0")}
+                  </span>
 
-                    <h2>{question.question}</h2>
-                  </div>
+                  <h2>
+                    {questions[currentQuestion].question}
+                  </h2>
+                </div>
 
-                  <div className="quiz-options">
-                    {question.options.map((option) => (
-                      <button
-                        type="button"
-                        key={option.id}
-                        className={`quiz-option ${
-                          answers[index] === option.id ? "selected" : ""
-                        }`}
-                        onClick={() => handleAnswer(index, option.id)}
-                      >
-                        <span className="option-radio">
-                          {answers[index] === option.id && (
-                            <span className="option-radio-dot" />
-                          )}
-                        </span>
+                <div className="quiz-options">
+                  {questions[currentQuestion].options.map((option) => (
+                    <button
+                      type="button"
+                      key={option.id}
+                      className={`quiz-option ${
+                        answers[currentQuestion] === option.id
+                          ? "selected"
+                          : ""
+                      }`}
+                      onClick={() => handleAnswer(option.id)}
+                    >
+                      <span className="option-radio">
+                        {answers[currentQuestion] === option.id && (
+                          <span className="option-radio-dot" />
+                        )}
+                      </span>
 
-                        <span>{option.text}</span>
-                      </button>
-                    ))}
-                  </div>
-                </section>
-              ))}
+                      <span>{option.text}</span>
+                    </button>
+                  ))}
+                </div>
+              </section>
             </div>
 
-            <button
-              type="button"
-              className="quiz-submit"
-              disabled={answeredCount !== questions.length}
-              onClick={() => setShowResult(true)}
-            >
-              شوف نتيجتك
-              <span>↗</span>
-            </button>
+            <div className="quiz-navigation">
 
-            {answeredCount !== questions.length && (
+              <button
+                type="button"
+                className="quiz-reset"
+                onClick={handlePrevious}
+                disabled={currentQuestion === 0}
+              >
+                السابق
+              </button>
+
+              <button
+                type="button"
+                className="quiz-submit"
+                disabled={!answers[currentQuestion]}
+                onClick={handleNext}
+              >
+                {currentQuestion === questions.length - 1
+                  ? "عرض نتيجتك"
+                  : "التالي"}
+
+                <span>↗</span>
+              </button>
+
+            </div>
+
+            {!answers[currentQuestion] && (
               <p className="quiz-hint">
-                جاوب على كل الأسئلة عشان تقدر تشوف النتيجة.
+                اختار إجابة عشان تقدر تنتقل للسؤال التالي.
               </p>
             )}
+
           </div>
         ) : (
           <div className="quiz-result-card">
-            <span className="quiz-badge">YOUR SKILLIO MATCH</span>
 
-            <div className="result-icon">{tracks[bestMatch.id].icon}</div>
+            <span className="quiz-badge">
+              YOUR SKILLIO MATCH
+            </span>
+
+            <div className="result-icon">
+              {tracks[bestMatch.id].icon}
+            </div>
 
             <h1>
               التراك الأقرب <span>ليك هو...</span>
@@ -291,15 +348,19 @@ function ChooseYourTrack() {
                 <div className="match-row" key={result.id}>
                   <div className="match-row-info">
                     <span>
-                      {tracks[result.id].icon} {tracks[result.id].name}
+                      {tracks[result.id].icon}{" "}
+                      {tracks[result.id].name}
                     </span>
+
                     <strong>{result.percentage}%</strong>
                   </div>
 
                   <div className="match-bar">
                     <div
                       className="match-bar-fill"
-                      style={{ width: `${result.percentage}%` }}
+                      style={{
+                        width: `${result.percentage}%`,
+                      }}
                     />
                   </div>
                 </div>
@@ -307,7 +368,10 @@ function ChooseYourTrack() {
             </div>
 
             <div className="result-actions">
-              <Link to={tracks[bestMatch.id].route} className="quiz-submit">
+              <Link
+                to={tracks[bestMatch.id].route}
+                className="quiz-submit"
+              >
                 استكشف التراكات
                 <span>↗</span>
               </Link>
@@ -320,6 +384,7 @@ function ChooseYourTrack() {
                 أعد الاختبار
               </button>
             </div>
+
           </div>
         )}
       </main>

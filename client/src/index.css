@@ -27,3 +27,7 @@ input,
 textarea {
   font: inherit;
 }
+/* Smooth scrolling between homepage sections */
+html {
+  scroll-behavior: smooth;
+}
