@@ -1,5 +1,17 @@
+
+import Navbar from "../components/shared/Navbar";
+import TracksExplorer from "../components/landing/TracksExplorer";
+
 function Tracks() {
-  return <h1>Tracks Page</h1>;
+  return (
+    <>
+      <Navbar />
+
+      <main>
+        <TracksExplorer />
+      </main>
+    </>
+  );
 }
 
 export default Tracks;
