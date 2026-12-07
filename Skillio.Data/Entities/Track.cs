@@ -1,4 +1,4 @@
-﻿namespace Skillio.Data.Entities;
+namespace Skillio.Data.Entities;
 
 public class Track
 {
@@ -17,5 +17,17 @@ public class Track
     public bool IsActive { get; set; } = true;
 
     public ICollection<StudentProfile> StudentProfiles { get; set; }
-        = new List<StudentProfile>();
+        = new HashSet<StudentProfile>();
+
+    public ICollection<TrackSkill> TrackSkills { get; set; }
+        = new HashSet<TrackSkill>();
+
+    public ICollection<RoadmapPhase> RoadmapPhases { get; set; }
+        = new HashSet<RoadmapPhase>();
+
+    public ICollection<OptionTrackWeight> OptionTrackWeights { get; set; } = new List<OptionTrackWeight>();
+
+    public ICollection<AssessmentAttempt> RecommendedAssessmentAttempts { get; set; } = new List<AssessmentAttempt>();
 }
+
+

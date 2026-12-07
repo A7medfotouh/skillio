@@ -14,4 +14,7 @@ public class User : IdentityUser
     public bool IsBlocked { get; set; } = false;
 
     public DateTime CreatedAt { get; set; } = DateTime.UtcNow;
+
+    public ICollection<AssessmentAttempt> AssessmentAttempts { get; set; } = new List<AssessmentAttempt>();
 }
+

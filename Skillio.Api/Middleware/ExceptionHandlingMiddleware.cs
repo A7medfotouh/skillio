@@ -1,4 +1,4 @@
-using System.Text.Json;
+﻿using System.Text.Json;
 using Skillio.Services.Exceptions;
 
 namespace Skillio.Api.Middleware;
@@ -46,7 +46,7 @@ public class ExceptionHandlingMiddleware
 
             await context.Response.WriteAsJsonAsync(new
             {
-                message = "??? ??? ??? ?????. ????? ???????? ??? ????."
+                message = "حدث خطأ غير متوقع. يرجى المحاولة مرة أخرى."
             });
         }
     }

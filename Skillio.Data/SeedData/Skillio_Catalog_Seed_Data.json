@@ -1,0 +1,4665 @@
+{
+  "Tracks": [
+    {
+      "TrackName": "Backend Development",
+      "Description": "Build server-side applications, APIs, business logic, and data-driven services."
+    },
+    {
+      "TrackName": "Frontend Development",
+      "Description": "Build accessible, responsive, and performant user interfaces for the web."
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "Description": "Build complete web applications across frontend, backend, databases, and deployment."
+    },
+    {
+      "TrackName": "Mobile Development",
+      "Description": "Build native and cross-platform applications for Android and iOS."
+    },
+    {
+      "TrackName": "Data Analysis",
+      "Description": "Turn raw data into reliable insights, reports, and actionable decisions."
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "Description": "Build, evaluate, and deploy machine learning and AI-powered applications."
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "Description": "Protect systems, applications, networks, and data through defensive and offensive security practices."
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "Description": "Design, deploy, secure, and operate applications and infrastructure on cloud platforms."
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "Description": "Automate software delivery and improve the reliability of infrastructure and applications."
+    },
+    {
+      "TrackName": "System Administration",
+      "Description": "Install, configure, secure, automate, and maintain operating systems and IT infrastructure."
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "Description": "Research user needs and design usable, accessible, and consistent digital experiences."
+    }
+  ],
+  "Skills": [
+    {
+      "SkillName": "AI Evaluation and Responsible AI",
+      "Category": "AI Engineering",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Core",
+      "Description": "Measure model quality, bias, robustness, and safety."
+    },
+    {
+      "SkillName": "Computer Vision",
+      "Category": "AI Specializations",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Build systems that interpret images and video."
+    },
+    {
+      "SkillName": "Natural Language Processing",
+      "Category": "AI Specializations",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Process and model human language data."
+    },
+    {
+      "SkillName": "API Documentation with OpenAPI",
+      "Category": "API Development",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Describe API contracts and generate interactive documentation."
+    },
+    {
+      "SkillName": "API Validation and Error Handling",
+      "Category": "API Development",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Validate incoming data and return predictable, secure error responses."
+    },
+    {
+      "SkillName": "RESTful API Design",
+      "Category": "API Development",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Design resource-oriented APIs with consistent routes, methods, and responses."
+    },
+    {
+      "SkillName": "Exploratory Data Analysis",
+      "Category": "Analysis",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Investigate datasets to discover patterns, anomalies, and relationships."
+    },
+    {
+      "SkillName": "OWASP Top 10",
+      "Category": "Application Security",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Recognize and prevent the most critical web application security risks."
+    },
+    {
+      "SkillName": "Secure Coding Practices",
+      "Category": "Application Security",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Apply secure development practices throughout the software lifecycle."
+    },
+    {
+      "SkillName": "Web Application Security",
+      "Category": "Application Security",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Identify and mitigate common web application vulnerabilities."
+    },
+    {
+      "SkillName": "Dependency Injection",
+      "Category": "Architecture",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Manage dependencies and application lifetimes through inversion of control."
+    },
+    {
+      "SkillName": "Layered and Clean Architecture",
+      "Category": "Architecture",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Separate responsibilities and keep business rules independent of infrastructure."
+    },
+    {
+      "SkillName": "Mobile App Architecture",
+      "Category": "Architecture",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Organize mobile applications into maintainable layers and components."
+    },
+    {
+      "SkillName": "Configuration Management",
+      "Category": "Automation",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Apply repeatable system configuration using automation tools."
+    },
+    {
+      "SkillName": "Infrastructure as Code with Terraform",
+      "Category": "Automation",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Provision and manage cloud infrastructure using declarative configuration."
+    },
+    {
+      "SkillName": "Message Queues and Event-Driven Messaging",
+      "Category": "Backend Architecture",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Optional",
+      "Description": "Decouple services and process messages asynchronously."
+    },
+    {
+      "SkillName": "Background Jobs",
+      "Category": "Backend Operations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Run scheduled or long-running tasks outside request handling."
+    },
+    {
+      "SkillName": "Dashboard Design",
+      "Category": "Business Intelligence",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Design useful dashboards with clear metrics and interaction."
+    },
+    {
+      "SkillName": "Power BI",
+      "Category": "Business Intelligence",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Build interactive reports and dashboards using Power BI."
+    },
+    {
+      "SkillName": "Tableau",
+      "Category": "Business Intelligence",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Create interactive visual analytics and dashboards."
+    },
+    {
+      "SkillName": "GitHub Actions",
+      "Category": "CI/CD Tools",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Automate workflows directly in GitHub repositories."
+    },
+    {
+      "SkillName": "Jenkins",
+      "Category": "CI/CD Tools",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Operate pipeline automation using Jenkins where adopted by a team."
+    },
+    {
+      "SkillName": "High Availability and Disaster Recovery",
+      "Category": "Cloud Architecture",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Design resilient systems with backup, recovery, and fault tolerance."
+    },
+    {
+      "SkillName": "Serverless Computing",
+      "Category": "Cloud Architecture",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Build event-driven workloads without managing underlying servers."
+    },
+    {
+      "SkillName": "Managed Database Services",
+      "Category": "Cloud Data",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Deploy and operate managed relational and NoSQL databases."
+    },
+    {
+      "SkillName": "Cloud Computing Fundamentals",
+      "Category": "Cloud Foundations",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Understand cloud service models, deployment models, regions, and shared responsibility."
+    },
+    {
+      "SkillName": "Cloud Compute Services",
+      "Category": "Cloud Infrastructure",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Deploy workloads using virtual machines and managed compute services."
+    },
+    {
+      "SkillName": "Cloud Networking",
+      "Category": "Cloud Infrastructure",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Configure virtual networks, subnets, routing, DNS, and network security."
+    },
+    {
+      "SkillName": "Cloud Platform Fundamentals",
+      "Category": "Cloud Infrastructure",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Understand core cloud compute, networking, storage, and identity services."
+    },
+    {
+      "SkillName": "Cloud Storage Services",
+      "Category": "Cloud Infrastructure",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Choose and configure object, block, and file storage services."
+    },
+    {
+      "SkillName": "Containers and Container Orchestration",
+      "Category": "Cloud Infrastructure",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Package and operate containerized workloads in cloud environments."
+    },
+    {
+      "SkillName": "Cloud Cost Management",
+      "Category": "Cloud Operations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Monitor, estimate, and optimize cloud resource spending."
+    },
+    {
+      "SkillName": "Cloud Monitoring and Observability",
+      "Category": "Cloud Operations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Monitor metrics, logs, traces, availability, and service health."
+    },
+    {
+      "SkillName": "AWS",
+      "Category": "Cloud Platforms",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Build and operate cloud workloads using Amazon Web Services."
+    },
+    {
+      "SkillName": "Google Cloud Platform (GCP)",
+      "Category": "Cloud Platforms",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Build and operate cloud workloads using Google Cloud."
+    },
+    {
+      "SkillName": "Microsoft Azure",
+      "Category": "Cloud Platforms",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Build and operate cloud workloads using Microsoft Azure."
+    },
+    {
+      "SkillName": "Cloud Identity and Access Management",
+      "Category": "Cloud Security",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Manage cloud identities, roles, policies, and least-privilege access."
+    },
+    {
+      "SkillName": "Cloud Security Best Practices",
+      "Category": "Cloud Security",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Core",
+      "Description": "Secure cloud workloads, identities, networks, data, and configurations."
+    },
+    {
+      "SkillName": "Cloud Security Fundamentals",
+      "Category": "Cloud Security",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Apply identity, network, data, and workload security controls in cloud environments."
+    },
+    {
+      "SkillName": "CI/CD Fundamentals",
+      "Category": "Cloud and Delivery",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Automate build, test, and deployment pipelines."
+    },
+    {
+      "SkillName": "Cloud Deployment",
+      "Category": "Cloud and Delivery",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Deploy a full-stack application to a cloud or managed hosting platform."
+    },
+    {
+      "SkillName": "Docker",
+      "Category": "Cloud and Delivery",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Build and run reproducible application containers."
+    },
+    {
+      "SkillName": "Developer Handoff",
+      "Category": "Collaboration",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Communicate layout, behavior, assets, and specifications to developers."
+    },
+    {
+      "SkillName": "Git and Version Control",
+      "Category": "Collaboration",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Track changes, create branches, merge work, and collaborate safely using Git."
+    },
+    {
+      "SkillName": "GitHub Collaboration",
+      "Category": "Collaboration",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Use repositories, issues, pull requests, reviews, and project workflows."
+    },
+    {
+      "SkillName": "Data Storytelling",
+      "Category": "Communication",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Explain findings, limitations, and recommendations to stakeholders."
+    },
+    {
+      "SkillName": "Ansible",
+      "Category": "Configuration Management",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Automate server configuration and repeatable operational tasks."
+    },
+    {
+      "SkillName": "Helm",
+      "Category": "Container Orchestration",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Optional",
+      "Description": "Package and configure Kubernetes applications."
+    },
+    {
+      "SkillName": "Kubernetes",
+      "Category": "Container Orchestration",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Deploy, scale, and manage containerized workloads."
+    },
+    {
+      "SkillName": "Docker Compose",
+      "Category": "Containers",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Run multi-container development and test environments."
+    },
+    {
+      "SkillName": "Docker Fundamentals",
+      "Category": "Containers",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Run and maintain containerized services on managed hosts."
+    },
+    {
+      "SkillName": "Database Migrations",
+      "Category": "Data Access",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Evolve database schemas safely across application versions."
+    },
+    {
+      "SkillName": "Entity Framework Core",
+      "Category": "Data Access",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Map .NET objects to relational data and manage database access with an ORM."
+    },
+    {
+      "SkillName": "ORM Fundamentals",
+      "Category": "Data Access",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Map application objects to database records using an ORM."
+    },
+    {
+      "SkillName": "ETL Fundamentals",
+      "Category": "Data Engineering",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Extract, transform, and load data from multiple sources."
+    },
+    {
+      "SkillName": "Data Cleaning",
+      "Category": "Data Preparation",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Identify and handle missing, duplicated, inconsistent, and invalid data."
+    },
+    {
+      "SkillName": "Data Quality and Validation",
+      "Category": "Data Preparation",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Check data accuracy, consistency, completeness, and validity."
+    },
+    {
+      "SkillName": "Excel",
+      "Category": "Data Tools",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Clean, analyze, and summarize tabular data using spreadsheets."
+    },
+    {
+      "SkillName": "Database Indexing and Query Optimization",
+      "Category": "Databases",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Improve query plans and database performance with indexes and measurement."
+    },
+    {
+      "SkillName": "Microsoft SQL Server",
+      "Category": "Databases",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Design, query, and operate applications using SQL Server."
+    },
+    {
+      "SkillName": "MongoDB",
+      "Category": "Databases",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Model and query document-oriented data when it fits the use case."
+    },
+    {
+      "SkillName": "MySQL",
+      "Category": "Databases",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Use MySQL for relational application data."
+    },
+    {
+      "SkillName": "PostgreSQL",
+      "Category": "Databases",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Design, query, and operate applications using PostgreSQL."
+    },
+    {
+      "SkillName": "Relational Database Design",
+      "Category": "Databases",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Model entities, relationships, constraints, and normalized relational schemas."
+    },
+    {
+      "SkillName": "SQL",
+      "Category": "Databases",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Query relational data using filtering, joins, aggregation, and data manipulation."
+    },
+    {
+      "SkillName": "Redis",
+      "Category": "Databases and Caching",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Use in-memory data structures for caching and fast data access."
+    },
+    {
+      "SkillName": "Deep Learning Fundamentals",
+      "Category": "Deep Learning",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Understand neural networks, training, and optimization."
+    },
+    {
+      "SkillName": "GitOps Fundamentals",
+      "Category": "Delivery Practices",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Optional",
+      "Description": "Manage infrastructure and application delivery through Git-driven workflows."
+    },
+    {
+      "SkillName": "Design Fundamentals",
+      "Category": "Design Foundations",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Understand visual hierarchy, balance, alignment, contrast, and composition."
+    },
+    {
+      "SkillName": "Figma",
+      "Category": "Design Tools",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Create design files, components, prototypes, and developer handoff in Figma."
+    },
+    {
+      "SkillName": "Browser Developer Tools",
+      "Category": "Developer Tools",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Debug layout, JavaScript, network requests, and performance in browsers."
+    },
+    {
+      "SkillName": "Data Structures and Algorithms",
+      "Category": "Foundations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Choose and implement common data structures and algorithms for practical problems."
+    },
+    {
+      "SkillName": "Object-Oriented Programming",
+      "Category": "Foundations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Apply encapsulation, abstraction, inheritance, and polymorphism where appropriate."
+    },
+    {
+      "SkillName": "Problem Solving",
+      "Category": "Foundations",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Break down problems, reason about edge cases, and develop systematic solutions."
+    },
+    {
+      "SkillName": "Programming Fundamentals",
+      "Category": "Foundations",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Understand variables, control flow, functions, data types, and basic program structure."
+    },
+    {
+      "SkillName": "ASP.NET Core",
+      "Category": "Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Build production-ready web APIs and services using the .NET platform."
+    },
+    {
+      "SkillName": "Django",
+      "Category": "Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Build data-driven Python web applications using Django's integrated framework."
+    },
+    {
+      "SkillName": "FastAPI",
+      "Category": "Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Build typed, high-performance Python APIs."
+    },
+    {
+      "SkillName": "Laravel",
+      "Category": "Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Build PHP web applications and APIs with Laravel."
+    },
+    {
+      "SkillName": "NestJS",
+      "Category": "Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Structure scalable Node.js services with modules, dependency injection, and decorators."
+    },
+    {
+      "SkillName": "Spring Boot",
+      "Category": "Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Build Java-based APIs and services with Spring Boot."
+    },
+    {
+      "SkillName": "Angular",
+      "Category": "Frontend Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Build structured enterprise web applications using Angular."
+    },
+    {
+      "SkillName": "Next.js",
+      "Category": "Frontend Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Build React applications with routing, rendering, and full-stack web capabilities."
+    },
+    {
+      "SkillName": "React",
+      "Category": "Frontend Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Build component-based user interfaces with React."
+    },
+    {
+      "SkillName": "Vue.js",
+      "Category": "Frontend Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Build reactive interfaces using Vue."
+    },
+    {
+      "SkillName": "Embeddings and Vector Search",
+      "Category": "Generative AI",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Represent semantic information and retrieve similar content."
+    },
+    {
+      "SkillName": "Large Language Model Fundamentals",
+      "Category": "Generative AI",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Understand tokens, context windows, inference, and model limitations."
+    },
+    {
+      "SkillName": "Prompt Engineering",
+      "Category": "Generative AI",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Recommended",
+      "Description": "Design and evaluate prompts for reliable model behavior."
+    },
+    {
+      "SkillName": "Retrieval-Augmented Generation (RAG)",
+      "Category": "Generative AI",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Ground language model responses in retrieved external information."
+    },
+    {
+      "SkillName": "Active Directory",
+      "Category": "Identity Services",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Manage centralized identities, domains, groups, and policies in Windows environments."
+    },
+    {
+      "SkillName": "Virtualization Fundamentals",
+      "Category": "Infrastructure",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Create and manage virtual machines and virtual infrastructure."
+    },
+    {
+      "SkillName": "Terraform",
+      "Category": "Infrastructure as Code",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Core",
+      "Description": "Provision infrastructure using version-controlled declarative code."
+    },
+    {
+      "SkillName": "PyTorch",
+      "Category": "ML Frameworks",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Build and train deep learning models using PyTorch."
+    },
+    {
+      "SkillName": "Scikit-learn",
+      "Category": "ML Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Build traditional machine learning pipelines in Python."
+    },
+    {
+      "SkillName": "TensorFlow and Keras",
+      "Category": "ML Frameworks",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Optional",
+      "Description": "Build and deploy deep learning models using TensorFlow and Keras."
+    },
+    {
+      "SkillName": "MLOps Fundamentals",
+      "Category": "MLOps",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Optional",
+      "Description": "Manage model versions, experiments, deployment, and monitoring."
+    },
+    {
+      "SkillName": "Model Deployment and Inference APIs",
+      "Category": "MLOps",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Serve models through reliable application interfaces."
+    },
+    {
+      "SkillName": "Machine Learning Fundamentals",
+      "Category": "Machine Learning",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Understand model training, features, generalization, and evaluation."
+    },
+    {
+      "SkillName": "Model Evaluation and Validation",
+      "Category": "Machine Learning",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Evaluate models using suitable metrics and validation strategies."
+    },
+    {
+      "SkillName": "Supervised Learning",
+      "Category": "Machine Learning",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Train models using labeled examples for prediction tasks."
+    },
+    {
+      "SkillName": "Unsupervised Learning",
+      "Category": "Machine Learning",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Discover structure and patterns in unlabeled data."
+    },
+    {
+      "SkillName": "Calculus Fundamentals",
+      "Category": "Mathematics",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Understand derivatives and gradients behind model optimization."
+    },
+    {
+      "SkillName": "Linear Algebra Fundamentals",
+      "Category": "Mathematics",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Understand vectors, matrices, and operations used in machine learning."
+    },
+    {
+      "SkillName": "Probability Fundamentals",
+      "Category": "Mathematics",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Recommended",
+      "Description": "Understand probability concepts used in data analysis."
+    },
+    {
+      "SkillName": "Probability and Statistics",
+      "Category": "Mathematics",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Apply statistical reasoning to data and model evaluation."
+    },
+    {
+      "SkillName": "Statistics Fundamentals",
+      "Category": "Mathematics",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Interpret distributions, variation, sampling, and statistical summaries."
+    },
+    {
+      "SkillName": "RabbitMQ",
+      "Category": "Messaging Tools",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Optional",
+      "Description": "Implement reliable message-based communication with RabbitMQ."
+    },
+    {
+      "SkillName": "App Store and Play Store Release",
+      "Category": "Mobile Delivery",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Prepare, sign, publish, and maintain mobile application releases."
+    },
+    {
+      "SkillName": "Local Data Persistence",
+      "Category": "Mobile Engineering",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Store application data locally and manage offline behavior."
+    },
+    {
+      "SkillName": "Mobile API Integration",
+      "Category": "Mobile Engineering",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Connect mobile applications to backend APIs securely."
+    },
+    {
+      "SkillName": "Mobile State Management",
+      "Category": "Mobile Engineering",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Manage application state and data flow across screens."
+    },
+    {
+      "SkillName": "Mobile UI and Navigation",
+      "Category": "Mobile Engineering",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Design screens, navigation flows, and platform-consistent interactions."
+    },
+    {
+      "SkillName": "Flutter",
+      "Category": "Mobile Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Build cross-platform mobile applications from a shared codebase."
+    },
+    {
+      "SkillName": "Jetpack Compose",
+      "Category": "Mobile Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Build native Android interfaces using declarative UI."
+    },
+    {
+      "SkillName": "React Native",
+      "Category": "Mobile Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Build cross-platform mobile apps using React and native components."
+    },
+    {
+      "SkillName": "SwiftUI",
+      "Category": "Mobile Frameworks",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Build declarative interfaces for Apple platforms."
+    },
+    {
+      "SkillName": "Android SDK",
+      "Category": "Mobile Platforms",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Use Android platform APIs, lifecycle, permissions, and app components."
+    },
+    {
+      "SkillName": "DNS and DHCP Administration",
+      "Category": "Networking",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Configure and troubleshoot core network services."
+    },
+    {
+      "SkillName": "Networking Fundamentals",
+      "Category": "Networking",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Understand TCP/IP, ports, DNS, routing, and network communication."
+    },
+    {
+      "SkillName": "Centralized Logging",
+      "Category": "Observability",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Aggregate and search logs across services and infrastructure."
+    },
+    {
+      "SkillName": "Monitoring with Prometheus and Grafana",
+      "Category": "Observability",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Collect metrics and build dashboards and alerts."
+    },
+    {
+      "SkillName": "Penetration Testing Fundamentals",
+      "Category": "Offensive Security",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Conduct authorized security tests using a structured methodology."
+    },
+    {
+      "SkillName": "Linux Services and Process Management",
+      "Category": "Operating Systems",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Manage systemd services, processes, logs, and startup behavior."
+    },
+    {
+      "SkillName": "Linux System Administration",
+      "Category": "Operating Systems",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Install, configure, maintain, and troubleshoot Linux servers."
+    },
+    {
+      "SkillName": "Windows Server Administration",
+      "Category": "Operating Systems",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Manage Windows Server roles, services, users, and policies."
+    },
+    {
+      "SkillName": "Application Logging and Monitoring",
+      "Category": "Operations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Capture structured logs and monitor application health."
+    },
+    {
+      "SkillName": "Backup and Disaster Recovery",
+      "Category": "Operations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Plan, automate, and test backups and recovery procedures."
+    },
+    {
+      "SkillName": "Patch and Update Management",
+      "Category": "Operations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Maintain secure and supported operating system versions."
+    },
+    {
+      "SkillName": "Server Monitoring and Troubleshooting",
+      "Category": "Operations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Diagnose system health, resource usage, and service failures."
+    },
+    {
+      "SkillName": "Caching Strategies",
+      "Category": "Performance",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Reduce repeated work and latency using appropriate cache patterns."
+    },
+    {
+      "SkillName": "Web Performance Optimization",
+      "Category": "Performance",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Improve loading speed, rendering performance, and Core Web Vitals."
+    },
+    {
+      "SkillName": "Asynchronous Programming",
+      "Category": "Programming Concepts",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Write non-blocking code and safely handle asynchronous operations."
+    },
+    {
+      "SkillName": "C#",
+      "Category": "Programming Languages",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Build backend applications with a statically typed, object-oriented language."
+    },
+    {
+      "SkillName": "Dart",
+      "Category": "Programming Languages",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Recommended",
+      "Description": "Use Dart to build cross-platform mobile applications."
+    },
+    {
+      "SkillName": "Go",
+      "Category": "Programming Languages",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Build efficient network services and concurrent backend applications."
+    },
+    {
+      "SkillName": "Java",
+      "Category": "Programming Languages",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Recommended",
+      "Description": "Build backend services using the Java ecosystem."
+    },
+    {
+      "SkillName": "JavaScript",
+      "Category": "Programming Languages",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Use JavaScript for server-side development and web application logic."
+    },
+    {
+      "SkillName": "Kotlin",
+      "Category": "Programming Languages",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Develop modern Android applications with Kotlin."
+    },
+    {
+      "SkillName": "Python",
+      "Category": "Programming Languages",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Use Python for APIs, automation, and data-oriented backend services."
+    },
+    {
+      "SkillName": "Swift",
+      "Category": "Programming Languages",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Develop native iOS applications with Swift."
+    },
+    {
+      "SkillName": "TypeScript",
+      "Category": "Programming Languages",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Add static typing and safer contracts to JavaScript backend projects."
+    },
+    {
+      "SkillName": "NumPy",
+      "Category": "Python Data Tools",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Perform numerical operations using multidimensional arrays."
+    },
+    {
+      "SkillName": "Pandas",
+      "Category": "Python Data Tools",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Manipulate structured datasets using DataFrames."
+    },
+    {
+      "SkillName": "Node.js",
+      "Category": "Runtime Platforms",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Run JavaScript applications on the server using Node.js."
+    },
+    {
+      "SkillName": "Bash and Shell Scripting",
+      "Category": "Scripting",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Automate infrastructure and delivery tasks with shell scripts."
+    },
+    {
+      "SkillName": "PowerShell",
+      "Category": "Scripting",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Automate Windows administration and operational workflows."
+    },
+    {
+      "SkillName": "Authentication and Authorization",
+      "Category": "Security",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Verify user identity and control access to application resources."
+    },
+    {
+      "SkillName": "JWT and Token-Based Security",
+      "Category": "Security",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Issue, validate, and protect access tokens for stateless authentication."
+    },
+    {
+      "SkillName": "Mobile App Security",
+      "Category": "Security",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Protect local data, credentials, network communication, and app integrity."
+    },
+    {
+      "SkillName": "OAuth 2.0 and OpenID Connect",
+      "Category": "Security",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Integrate delegated authorization and modern identity providers."
+    },
+    {
+      "SkillName": "Secure Coding and OWASP Top 10",
+      "Category": "Security",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Prevent common web application vulnerabilities using secure development practices."
+    },
+    {
+      "SkillName": "System Hardening",
+      "Category": "Security",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Core",
+      "Description": "Reduce attack surface through secure configuration and access controls."
+    },
+    {
+      "SkillName": "Web Security Fundamentals",
+      "Category": "Security",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Protect frontend applications against common browser-based security risks."
+    },
+    {
+      "SkillName": "Cryptography Fundamentals",
+      "Category": "Security Foundations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Understand encryption, hashing, signatures, and key management."
+    },
+    {
+      "SkillName": "Cybersecurity Fundamentals",
+      "Category": "Security Foundations",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Understand threats, vulnerabilities, controls, and security principles."
+    },
+    {
+      "SkillName": "Identity and Access Management",
+      "Category": "Security Operations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Manage identities, authentication, permissions, and least privilege."
+    },
+    {
+      "SkillName": "Incident Response Fundamentals",
+      "Category": "Security Operations",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Core",
+      "Description": "Prepare for, investigate, contain, and recover from security incidents."
+    },
+    {
+      "SkillName": "Infrastructure Security",
+      "Category": "Security Operations",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Core",
+      "Description": "Apply hardening, access controls, and secure infrastructure practices."
+    },
+    {
+      "SkillName": "Secrets and Configuration Management",
+      "Category": "Security Operations",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Store and inject secrets safely across environments."
+    },
+    {
+      "SkillName": "Security Information and Event Management (SIEM)",
+      "Category": "Security Operations",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Collect and analyze security events to detect suspicious activity."
+    },
+    {
+      "SkillName": "Vulnerability Assessment",
+      "Category": "Security Testing",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Identify, prioritize, and document security weaknesses."
+    },
+    {
+      "SkillName": "Burp Suite",
+      "Category": "Security Tools",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Optional",
+      "Description": "Inspect and test web application traffic in authorized environments."
+    },
+    {
+      "SkillName": "Wireshark",
+      "Category": "Security Tools",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Capture and analyze network traffic for troubleshooting and security."
+    },
+    {
+      "SkillName": "User and Group Management",
+      "Category": "System Security",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Manage accounts, groups, permissions, and access policies."
+    },
+    {
+      "SkillName": "Command Line and Shell Scripting",
+      "Category": "Systems",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Recommended",
+      "Description": "Automate common tasks with shell commands and scripts."
+    },
+    {
+      "SkillName": "File Systems and Storage Management",
+      "Category": "Systems",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Configure disks, partitions, file systems, and storage capacity."
+    },
+    {
+      "SkillName": "Linux Fundamentals",
+      "Category": "Systems",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Use the Linux shell, filesystem, processes, permissions, and package tools."
+    },
+    {
+      "SkillName": "Windows Fundamentals",
+      "Category": "Systems",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Recommended",
+      "Description": "Understand Windows architecture, accounts, permissions, and event logs."
+    },
+    {
+      "SkillName": "API Testing",
+      "Category": "Testing",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Verify API behavior, status codes, validation, and authentication flows."
+    },
+    {
+      "SkillName": "Frontend Testing",
+      "Category": "Testing",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Test components, interactions, and end-to-end user flows."
+    },
+    {
+      "SkillName": "Mobile Testing",
+      "Category": "Testing",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Test application logic, UI behavior, and device compatibility."
+    },
+    {
+      "SkillName": "Unit and Integration Testing",
+      "Category": "Testing",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Test application logic and interactions with external dependencies."
+    },
+    {
+      "SkillName": "Pytest",
+      "Category": "Testing Tools",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Optional",
+      "Description": "Write maintainable automated tests for Python applications."
+    },
+    {
+      "SkillName": "xUnit",
+      "Category": "Testing Tools",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Write automated tests for .NET applications using xUnit."
+    },
+    {
+      "SkillName": "Accessibility and Inclusive Design",
+      "Category": "UI Design",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Design inclusive experiences that meet accessibility expectations."
+    },
+    {
+      "SkillName": "Design Systems",
+      "Category": "UI Design",
+      "SuggestedLevel": "Advanced",
+      "Priority": "Recommended",
+      "Description": "Build reusable components, tokens, and interface standards."
+    },
+    {
+      "SkillName": "Responsive Interface Design",
+      "Category": "UI Design",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Design interfaces that adapt across devices and screen sizes."
+    },
+    {
+      "SkillName": "Visual Interface Design",
+      "Category": "UI Design",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Create polished and consistent digital interfaces."
+    },
+    {
+      "SkillName": "Accessibility (WCAG)",
+      "Category": "UI Engineering",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Build interfaces usable by people with diverse abilities and assistive technologies."
+    },
+    {
+      "SkillName": "Frontend Form Validation",
+      "Category": "UI Engineering",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Validate user input and provide clear accessible feedback."
+    },
+    {
+      "SkillName": "Responsive Web Design",
+      "Category": "UI Engineering",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Create interfaces that adapt to different screen sizes and input devices."
+    },
+    {
+      "SkillName": "State Management",
+      "Category": "UI Engineering",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Manage shared and complex application state predictably."
+    },
+    {
+      "SkillName": "Information Architecture",
+      "Category": "UX Design",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Organize content and navigation so users can find what they need."
+    },
+    {
+      "SkillName": "Interaction Design",
+      "Category": "UX Design",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Design clear behaviors, feedback, states, and transitions."
+    },
+    {
+      "SkillName": "Prototyping",
+      "Category": "UX Design",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Create interactive prototypes to test ideas before implementation."
+    },
+    {
+      "SkillName": "User Flows and Task Flows",
+      "Category": "UX Design",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Map the steps users take to complete important tasks."
+    },
+    {
+      "SkillName": "Wireframing",
+      "Category": "UX Design",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Create low-fidelity layouts to explore structure and interaction."
+    },
+    {
+      "SkillName": "User-Centered Design",
+      "Category": "UX Foundations",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Make design decisions based on user needs, context, and evidence."
+    },
+    {
+      "SkillName": "Personas and User Journey Maps",
+      "Category": "UX Research",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Synthesize research into user archetypes and experience journeys."
+    },
+    {
+      "SkillName": "Usability Testing",
+      "Category": "UX Research",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Evaluate designs with users and turn findings into improvements."
+    },
+    {
+      "SkillName": "User Research",
+      "Category": "UX Research",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Plan interviews, surveys, and observations to understand user needs."
+    },
+    {
+      "SkillName": "Typography and Color Theory",
+      "Category": "Visual Design",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Choose readable type and accessible color systems."
+    },
+    {
+      "SkillName": "Data Visualization",
+      "Category": "Visualization",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Choose clear visual encodings to communicate data insights."
+    },
+    {
+      "SkillName": "Matplotlib",
+      "Category": "Visualization Tools",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Create customizable charts and plots in Python."
+    },
+    {
+      "SkillName": "Seaborn",
+      "Category": "Visualization Tools",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Create statistical visualizations in Python."
+    },
+    {
+      "SkillName": "API Integration",
+      "Category": "Web Development",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Consume REST APIs and handle loading, errors, and data updates."
+    },
+    {
+      "SkillName": "CSS",
+      "Category": "Web Fundamentals",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Style interfaces using layout, responsive rules, and modern CSS features."
+    },
+    {
+      "SkillName": "DOM and Browser APIs",
+      "Category": "Web Fundamentals",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Core",
+      "Description": "Work with the document model, browser events, storage, and platform APIs."
+    },
+    {
+      "SkillName": "HTML",
+      "Category": "Web Fundamentals",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Structure semantic web pages using modern HTML."
+    },
+    {
+      "SkillName": "HTTP and HTTPS",
+      "Category": "Web Fundamentals",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Understand requests, responses, headers, methods, status codes, and secure transport."
+    },
+    {
+      "SkillName": "JSON",
+      "Category": "Web Fundamentals",
+      "SuggestedLevel": "Beginner",
+      "Priority": "Core",
+      "Description": "Read, produce, validate, and exchange JSON data."
+    },
+    {
+      "SkillName": "Nginx",
+      "Category": "Web Infrastructure",
+      "SuggestedLevel": "Intermediate",
+      "Priority": "Recommended",
+      "Description": "Configure reverse proxying, TLS termination, and web traffic routing."
+    }
+  ],
+  "TrackSkills": [
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "AI Evaluation and Responsible AI",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Calculus Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Computer Vision",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Data Cleaning",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Deep Learning Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Embeddings and Vector Search",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Large Language Model Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Linear Algebra Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "MLOps Fundamentals",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Machine Learning Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Model Deployment and Inference APIs",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Model Evaluation and Validation",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Natural Language Processing",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "NumPy",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Pandas",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Probability and Statistics",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Prompt Engineering",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "PyTorch",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Python",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Retrieval-Augmented Generation (RAG)",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Scikit-learn",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Supervised Learning",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "TensorFlow and Keras",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "SkillName": "Unsupervised Learning",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "API Documentation with OpenAPI",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "API Testing",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "API Validation and Error Handling",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "ASP.NET Core",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Application Logging and Monitoring",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Asynchronous Programming",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Authentication and Authorization",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Background Jobs",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "C#",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "CI/CD Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Caching Strategies",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Data Structures and Algorithms",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Database Migrations",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Dependency Injection",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Docker",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Entity Framework Core",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "FastAPI",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Git and Version Control",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "HTTP and HTTPS",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "JSON",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "JWT and Token-Based Security",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Java",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Node.js",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Object-Oriented Programming",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Problem Solving",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Programming Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Python",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "RESTful API Design",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Relational Database Design",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "SQL",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Secure Coding and OWASP Top 10",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Spring Boot",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Backend Development",
+      "SkillName": "Unit and Integration Testing",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "AWS",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Cloud Compute Services",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Cloud Computing Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Cloud Cost Management",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Cloud Identity and Access Management",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Cloud Monitoring and Observability",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Cloud Networking",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Cloud Security Best Practices",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Cloud Storage Services",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Containers and Container Orchestration",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Google Cloud Platform (GCP)",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "High Availability and Disaster Recovery",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Infrastructure as Code with Terraform",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Managed Database Services",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Microsoft Azure",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "SkillName": "Serverless Computing",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Burp Suite",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Cloud Security Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Cryptography Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Cybersecurity Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Identity and Access Management",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Incident Response Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Linux Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Networking Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "OWASP Top 10",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Penetration Testing Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Python",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Secure Coding Practices",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Security Information and Event Management (SIEM)",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Vulnerability Assessment",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Web Application Security",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Windows Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Wireshark",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Dashboard Design",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Data Cleaning",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Data Quality and Validation",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Data Storytelling",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Data Visualization",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "ETL Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Excel",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Exploratory Data Analysis",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Matplotlib",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "NumPy",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Pandas",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Power BI",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Probability Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Python",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "SQL",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Seaborn",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Statistics Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Data Analysis",
+      "SkillName": "Tableau",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Ansible",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Bash and Shell Scripting",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "CI/CD Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Centralized Logging",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Cloud Platform Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Docker",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Docker Compose",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Git and Version Control",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "GitHub Actions",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "GitOps Fundamentals",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Helm",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Infrastructure Security",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Jenkins",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Kubernetes",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Linux Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Monitoring with Prometheus and Grafana",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Nginx",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Secrets and Configuration Management",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "SkillName": "Terraform",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "API Integration",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "Accessibility (WCAG)",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "Angular",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "Browser Developer Tools",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "CSS",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "DOM and Browser APIs",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "Frontend Form Validation",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "Frontend Testing",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "HTML",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "JavaScript",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "Next.js",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "React",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "Responsive Web Design",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "State Management",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "TypeScript",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "Vue.js",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "Web Performance Optimization",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Frontend Development",
+      "SkillName": "Web Security Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "API Integration",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "ASP.NET Core",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "Authentication and Authorization",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "CI/CD Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "CSS",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "Cloud Deployment",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "Docker",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "Git and Version Control",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "HTML",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "JavaScript",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "Next.js",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "Node.js",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "ORM Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "PostgreSQL",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "RESTful API Design",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "React",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "Relational Database Design",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "SQL",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "TypeScript",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "SkillName": "Unit and Integration Testing",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Android SDK",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "App Store and Play Store Release",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Dart",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Flutter",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Jetpack Compose",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Kotlin",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Local Data Persistence",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Mobile API Integration",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Mobile App Architecture",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Mobile App Security",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Mobile State Management",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Mobile Testing",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Mobile UI and Navigation",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "React Native",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "Swift",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "Mobile Development",
+      "SkillName": "SwiftUI",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Active Directory",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Backup and Disaster Recovery",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Bash and Shell Scripting",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Configuration Management",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "DNS and DHCP Administration",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Docker Fundamentals",
+      "TrackPriority": "Optional",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "File Systems and Storage Management",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Linux Services and Process Management",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Linux System Administration",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Networking Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Patch and Update Management",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "PowerShell",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Server Monitoring and Troubleshooting",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "System Hardening",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "User and Group Management",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Virtualization Fundamentals",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "System Administration",
+      "SkillName": "Windows Server Administration",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Accessibility and Inclusive Design",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Design Fundamentals",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Design Systems",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Advanced"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Developer Handoff",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Figma",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Information Architecture",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Interaction Design",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Personas and User Journey Maps",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Prototyping",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Responsive Interface Design",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Typography and Color Theory",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Usability Testing",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "User Flows and Task Flows",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "User Research",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "User-Centered Design",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Beginner"
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "SkillName": "Visual Interface Design",
+      "TrackPriority": "Core",
+      "SuggestedLevelForTrack": "Intermediate"
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "SkillName": "Bash and Shell Scripting",
+      "TrackPriority": "Recommended",
+      "SuggestedLevelForTrack": "Intermediate"
+    }
+  ],
+  "Roadmaps": [
+    {
+      "TrackName": "Backend Development",
+      "Step": "01",
+      "Phase": "Programming and CS Foundations",
+      "SkillsAndTopics": "Programming Fundamentals, Problem Solving, Data Structures and Algorithms, Object-Oriented Programming, one primary programming language",
+      "SuggestedLevel": "Beginner",
+      "PracticalOutcome": "Build small console applications and solve basic problems using one language."
+    },
+    {
+      "TrackName": "Backend Development",
+      "Step": "02",
+      "Phase": "Databases and Data Modeling",
+      "SkillsAndTopics": "SQL, Relational Database Design, Database Migrations, one relational database such as PostgreSQL or Microsoft SQL Server",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Design a relational schema, write queries, and implement data persistence for a small application."
+    },
+    {
+      "TrackName": "Backend Development",
+      "Step": "03",
+      "Phase": "Web Fundamentals and API Development",
+      "SkillsAndTopics": "HTTP and HTTPS, JSON, RESTful API Design, API Validation and Error Handling, API Testing, one backend framework",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Build and document a REST API with validated requests and consistent error responses."
+    },
+    {
+      "TrackName": "Backend Development",
+      "Step": "04",
+      "Phase": "Application Architecture and Security",
+      "SkillsAndTopics": "Dependency Injection, Layered and Clean Architecture, Authentication and Authorization, Secure Coding and OWASP Top 10",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Build an authenticated API with clear service boundaries and secure access rules."
+    },
+    {
+      "TrackName": "Backend Development",
+      "Step": "05",
+      "Phase": "Testing and Production Readiness",
+      "SkillsAndTopics": "Unit and Integration Testing, Asynchronous Programming, Application Logging and Monitoring, Caching Strategies",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Add automated tests, structured logs, and a measured performance improvement."
+    },
+    {
+      "TrackName": "Backend Development",
+      "Step": "06",
+      "Phase": "Deployment and Further Practice",
+      "SkillsAndTopics": "Docker, CI/CD Fundamentals, API Documentation with OpenAPI, optional Background Jobs and messaging concepts",
+      "SuggestedLevel": "Intermediate to Advanced",
+      "PracticalOutcome": "Deploy a production-style API and document its setup, architecture, and operational considerations."
+    },
+    {
+      "TrackName": "Frontend Development",
+      "Step": "01",
+      "Phase": "Web Foundations",
+      "SkillsAndTopics": "HTML, CSS, JavaScript, Browser Developer Tools",
+      "SuggestedLevel": "Beginner",
+      "PracticalOutcome": "Build semantic multi-page websites."
+    },
+    {
+      "TrackName": "Frontend Development",
+      "Step": "02",
+      "Phase": "Responsive and Accessible Interfaces",
+      "SkillsAndTopics": "Responsive Web Design, Accessibility (WCAG), forms, DOM and Browser APIs",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Build an accessible responsive interface."
+    },
+    {
+      "TrackName": "Frontend Development",
+      "Step": "03",
+      "Phase": "Modern Frontend Development",
+      "SkillsAndTopics": "TypeScript, React, component design, state management",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Build a component-based application."
+    },
+    {
+      "TrackName": "Frontend Development",
+      "Step": "04",
+      "Phase": "Routing and API Integration",
+      "SkillsAndTopics": "Next.js or another framework, API Integration, frontend form validation",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Build an application connected to a REST API."
+    },
+    {
+      "TrackName": "Frontend Development",
+      "Step": "05",
+      "Phase": "Quality and Performance",
+      "SkillsAndTopics": "Frontend Testing, Web Performance Optimization, Web Security Fundamentals",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Test and optimize the application."
+    },
+    {
+      "TrackName": "Frontend Development",
+      "Step": "06",
+      "Phase": "Portfolio Project",
+      "SkillsAndTopics": "GitHub collaboration, deployment, documentation",
+      "SuggestedLevel": "Intermediate to Advanced",
+      "PracticalOutcome": "Publish a complete frontend project with a clear README."
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "Step": "01",
+      "Phase": "Web and Programming Foundations",
+      "SkillsAndTopics": "HTML, CSS, JavaScript, Git and Version Control",
+      "SuggestedLevel": "Beginner",
+      "PracticalOutcome": "Build a responsive interactive website."
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "Step": "02",
+      "Phase": "Frontend Framework",
+      "SkillsAndTopics": "TypeScript, React, Next.js, API Integration",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Build the frontend for a data-driven application."
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "Step": "03",
+      "Phase": "Backend and API",
+      "SkillsAndTopics": "ASP.NET Core or Node.js, RESTful API Design, validation, authentication",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Build a backend API for the frontend."
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "Step": "04",
+      "Phase": "Database and Data Access",
+      "SkillsAndTopics": "SQL, Relational Database Design, PostgreSQL, ORM Fundamentals",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Persist and query application data."
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "Step": "05",
+      "Phase": "Integration and Quality",
+      "SkillsAndTopics": "Unit and Integration Testing, security, error handling",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Integrate frontend and backend and add tests."
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "Step": "06",
+      "Phase": "Deployment",
+      "SkillsAndTopics": "Docker, CI/CD, Cloud Deployment",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Deploy a full-stack application with environment configuration."
+    },
+    {
+      "TrackName": "Mobile Development",
+      "Step": "01",
+      "Phase": "Programming Foundations",
+      "SkillsAndTopics": "Kotlin, Swift, or Dart; programming fundamentals",
+      "SuggestedLevel": "Beginner",
+      "PracticalOutcome": "Build small language exercises and simple screens."
+    },
+    {
+      "TrackName": "Mobile Development",
+      "Step": "02",
+      "Phase": "Platform and UI Foundations",
+      "SkillsAndTopics": "Android SDK or SwiftUI/Jetpack Compose or Flutter; Mobile UI and Navigation",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Build a multi-screen mobile application."
+    },
+    {
+      "TrackName": "Mobile Development",
+      "Step": "03",
+      "Phase": "Architecture and State",
+      "SkillsAndTopics": "Mobile App Architecture, Mobile State Management",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Structure the app and manage screen state."
+    },
+    {
+      "TrackName": "Mobile Development",
+      "Step": "04",
+      "Phase": "Data and Networking",
+      "SkillsAndTopics": "Mobile API Integration, Local Data Persistence",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Connect to an API and support local persistence."
+    },
+    {
+      "TrackName": "Mobile Development",
+      "Step": "05",
+      "Phase": "Quality and Security",
+      "SkillsAndTopics": "Mobile Testing, Mobile App Security",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Test the app and protect user data."
+    },
+    {
+      "TrackName": "Mobile Development",
+      "Step": "06",
+      "Phase": "Release",
+      "SkillsAndTopics": "App Store and Play Store Release",
+      "SuggestedLevel": "Intermediate to Advanced",
+      "PracticalOutcome": "Prepare and publish a release build."
+    },
+    {
+      "TrackName": "Data Analysis",
+      "Step": "01",
+      "Phase": "Data and Spreadsheet Foundations",
+      "SkillsAndTopics": "Excel, Statistics Fundamentals, Probability Fundamentals",
+      "SuggestedLevel": "Beginner",
+      "PracticalOutcome": "Analyze a small dataset and summarize key metrics."
+    },
+    {
+      "TrackName": "Data Analysis",
+      "Step": "02",
+      "Phase": "SQL and Data Retrieval",
+      "SkillsAndTopics": "SQL, relational concepts, data quality",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Answer business questions using SQL queries."
+    },
+    {
+      "TrackName": "Data Analysis",
+      "Step": "03",
+      "Phase": "Python for Analysis",
+      "SkillsAndTopics": "Python, NumPy, Pandas, Data Cleaning",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Clean and transform a real-world dataset."
+    },
+    {
+      "TrackName": "Data Analysis",
+      "Step": "04",
+      "Phase": "Exploration and Visualization",
+      "SkillsAndTopics": "Exploratory Data Analysis, Data Visualization, Matplotlib, Seaborn",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Create an analysis notebook with clear charts."
+    },
+    {
+      "TrackName": "Data Analysis",
+      "Step": "05",
+      "Phase": "Business Intelligence",
+      "SkillsAndTopics": "Power BI or Tableau, Dashboard Design, Data Storytelling",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Build an interactive dashboard and present findings."
+    },
+    {
+      "TrackName": "Data Analysis",
+      "Step": "06",
+      "Phase": "End-to-End Analysis",
+      "SkillsAndTopics": "ETL Fundamentals, Data Quality and Validation",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Deliver a reproducible analysis from raw data to recommendations."
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "Step": "01",
+      "Phase": "Programming and Mathematics",
+      "SkillsAndTopics": "Python, Linear Algebra Fundamentals, Probability and Statistics",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Complete Python exercises and core math practice."
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "Step": "02",
+      "Phase": "Data Preparation",
+      "SkillsAndTopics": "NumPy, Pandas, Data Cleaning",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Prepare a clean dataset for modeling."
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "Step": "03",
+      "Phase": "Machine Learning",
+      "SkillsAndTopics": "Machine Learning Fundamentals, Supervised Learning, Unsupervised Learning, Scikit-learn",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Train and compare baseline models."
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "Step": "04",
+      "Phase": "Evaluation and Deep Learning",
+      "SkillsAndTopics": "Model Evaluation and Validation, Deep Learning Fundamentals, PyTorch",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Evaluate models and implement a neural network."
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "Step": "05",
+      "Phase": "AI Specializations",
+      "SkillsAndTopics": "NLP, Computer Vision, LLM Fundamentals, embeddings, RAG",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Build a focused AI application."
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "Step": "06",
+      "Phase": "Deployment and Responsibility",
+      "SkillsAndTopics": "AI Evaluation and Responsible AI, Model Deployment, MLOps Fundamentals",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Deploy and monitor a model with documented limitations."
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "Step": "01",
+      "Phase": "IT and Networking Foundations",
+      "SkillsAndTopics": "Networking Fundamentals, Linux Fundamentals, Windows Fundamentals",
+      "SuggestedLevel": "Beginner",
+      "PracticalOutcome": "Practice network and operating-system fundamentals in a legal lab."
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "Step": "02",
+      "Phase": "Security Foundations",
+      "SkillsAndTopics": "Cybersecurity Fundamentals, Cryptography Fundamentals, Identity and Access Management",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Explain common threats and apply basic controls."
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "Step": "03",
+      "Phase": "Application and System Security",
+      "SkillsAndTopics": "Web Application Security, OWASP Top 10, Secure Coding Practices",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Identify and remediate vulnerabilities in a deliberately vulnerable lab."
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "Step": "04",
+      "Phase": "Security Assessment",
+      "SkillsAndTopics": "Vulnerability Assessment, Wireshark, Burp Suite",
+      "SuggestedLevel": "Intermediate to Advanced",
+      "PracticalOutcome": "Produce a scoped assessment report in an authorized environment."
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "Step": "05",
+      "Phase": "Detection and Response",
+      "SkillsAndTopics": "SIEM, Incident Response Fundamentals",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Analyze sample logs and document an incident response."
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "Step": "06",
+      "Phase": "Specialization",
+      "SkillsAndTopics": "Penetration Testing Fundamentals, Cloud Security Fundamentals",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Complete a documented defensive or authorized offensive security project."
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "Step": "01",
+      "Phase": "Cloud Foundations",
+      "SkillsAndTopics": "Cloud Computing Fundamentals, networking, Linux fundamentals",
+      "SuggestedLevel": "Beginner",
+      "PracticalOutcome": "Explain cloud models and deploy a basic workload."
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "Step": "02",
+      "Phase": "Choose a Cloud Platform",
+      "SkillsAndTopics": "AWS or Azure or GCP, Cloud IAM",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Deploy compute and storage resources on one provider."
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "Step": "03",
+      "Phase": "Core Cloud Infrastructure",
+      "SkillsAndTopics": "Cloud Networking, Cloud Compute Services, Cloud Storage Services, Managed Database Services",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Build a small secure cloud architecture."
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "Step": "04",
+      "Phase": "Modern Workloads",
+      "SkillsAndTopics": "Containers and Container Orchestration, Serverless Computing",
+      "SuggestedLevel": "Intermediate to Advanced",
+      "PracticalOutcome": "Deploy a containerized or serverless application."
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "Step": "05",
+      "Phase": "Automation and Operations",
+      "SkillsAndTopics": "Terraform, Cloud Monitoring and Observability, Cloud Cost Management",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Provision infrastructure as code and monitor cost and health."
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "Step": "06",
+      "Phase": "Security and Resilience",
+      "SkillsAndTopics": "Cloud Security Best Practices, High Availability and Disaster Recovery",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Design and test a resilient cloud deployment."
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "Step": "01",
+      "Phase": "Operating System and Automation",
+      "SkillsAndTopics": "Linux Fundamentals, Bash and Shell Scripting, Git and Version Control",
+      "SuggestedLevel": "Beginner",
+      "PracticalOutcome": "Automate routine tasks on a Linux environment."
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "Step": "02",
+      "Phase": "Build and Delivery Pipelines",
+      "SkillsAndTopics": "CI/CD Fundamentals, GitHub Actions",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Create a pipeline that builds and tests an application."
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "Step": "03",
+      "Phase": "Containers",
+      "SkillsAndTopics": "Docker, Docker Compose",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Containerize an application and its dependencies."
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "Step": "04",
+      "Phase": "Cloud and Infrastructure as Code",
+      "SkillsAndTopics": "Cloud Platform Fundamentals, Terraform, Ansible",
+      "SuggestedLevel": "Intermediate to Advanced",
+      "PracticalOutcome": "Provision repeatable infrastructure."
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "Step": "05",
+      "Phase": "Orchestration and Delivery",
+      "SkillsAndTopics": "Kubernetes, Helm, GitOps Fundamentals",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Deploy and update an application on Kubernetes."
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "Step": "06",
+      "Phase": "Observability and Security",
+      "SkillsAndTopics": "Prometheus and Grafana, Centralized Logging, Secrets Management, Infrastructure Security",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Monitor a deployment and apply security controls."
+    },
+    {
+      "TrackName": "System Administration",
+      "Step": "01",
+      "Phase": "Operating System Foundations",
+      "SkillsAndTopics": "Linux System Administration, Windows Server Administration",
+      "SuggestedLevel": "Beginner",
+      "PracticalOutcome": "Install and configure virtual machines."
+    },
+    {
+      "TrackName": "System Administration",
+      "Step": "02",
+      "Phase": "Users, Storage, and Services",
+      "SkillsAndTopics": "User and Group Management, File Systems and Storage Management, Linux Services and Process Management",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Manage users, services, and storage."
+    },
+    {
+      "TrackName": "System Administration",
+      "Step": "03",
+      "Phase": "Networking and Identity",
+      "SkillsAndTopics": "Networking Fundamentals, DNS and DHCP Administration, Active Directory",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Configure and troubleshoot core network services."
+    },
+    {
+      "TrackName": "System Administration",
+      "Step": "04",
+      "Phase": "Automation and Virtualization",
+      "SkillsAndTopics": "PowerShell, Bash and Shell Scripting, Virtualization Fundamentals, Configuration Management",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Automate routine administration."
+    },
+    {
+      "TrackName": "System Administration",
+      "Step": "05",
+      "Phase": "Operations and Recovery",
+      "SkillsAndTopics": "Server Monitoring and Troubleshooting, Backup and Disaster Recovery, Patch Management",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Monitor systems and test recovery procedures."
+    },
+    {
+      "TrackName": "System Administration",
+      "Step": "06",
+      "Phase": "Security and Hardening",
+      "SkillsAndTopics": "System Hardening, access control, audit and logging",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Harden a server and document security configuration."
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "Step": "01",
+      "Phase": "Design and User-Centered Foundations",
+      "SkillsAndTopics": "Design Fundamentals, User-Centered Design, typography and color",
+      "SuggestedLevel": "Beginner",
+      "PracticalOutcome": "Recreate and critique simple interface layouts."
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "Step": "02",
+      "Phase": "Research and Discovery",
+      "SkillsAndTopics": "User Research, Personas and User Journey Maps",
+      "SuggestedLevel": "Beginner to Intermediate",
+      "PracticalOutcome": "Conduct small-scale user research and summarize findings."
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "Step": "03",
+      "Phase": "Structure and Flows",
+      "SkillsAndTopics": "Information Architecture, User Flows and Task Flows, Wireframing",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Create navigation structure and low-fidelity wireframes."
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "Step": "04",
+      "Phase": "Interface and Interaction",
+      "SkillsAndTopics": "Visual Interface Design, Interaction Design, Responsive Interface Design",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Design key screens and interaction states."
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "Step": "05",
+      "Phase": "Prototyping and Validation",
+      "SkillsAndTopics": "Prototyping, Usability Testing, Accessibility and Inclusive Design",
+      "SuggestedLevel": "Intermediate",
+      "PracticalOutcome": "Test a prototype and iterate based on findings."
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "Step": "06",
+      "Phase": "Design Systems and Handoff",
+      "SkillsAndTopics": "Figma, Design Systems, Developer Handoff",
+      "SuggestedLevel": "Advanced",
+      "PracticalOutcome": "Deliver a reusable component library and developer-ready specs."
+    }
+  ],
+  "AssessmentQuestions": [
+    {
+      "QuestionID": "Q01",
+      "Question": "وأنت بتفكر تعمل مشروع، أنهي نوع من الشغل بتستمتع بيه أكتر؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q02",
+      "Question": "لما تستخدم تطبيق جديد، أنهي جزء بيشد فضولك وتحب تفهم بيشتغل إزاي؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q03",
+      "Question": "لو هتختار مهمة واحدة تنفذها في مشروع، هتختار إيه؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q04",
+      "Question": "أنهي نوع من الشغل اللي بيحصل خلف الكواليس تحب تكون مسؤول عنه؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q05",
+      "Question": "لو هتحسّن تطبيق موجود، أنهي جانب هتبدأ تشتغل عليه؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q06",
+      "Question": "أنهي إنجاز من دول هتحس إنه بيعبر عن شغلك ويفرحك؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q07",
+      "Question": "لو ظهر عطل في نظام، أنهي نوع من المشاكل تحب تدور على سببها؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q08",
+      "Question": "أنهي موضوع من دول تحب تتعمق في تعلمه؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q09",
+      "Question": "داخل فريق مشروع، أنهي مسؤولية تفضّل تتولاها؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q10",
+      "Question": "لو عندك وقت تعمل مشروع من الصفر، أنهي فكرة تختار؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q11",
+      "Question": "أنهي جزء من المنتج الرقمي تحب تكون مسؤول عن تصميمه أو تطويره؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    },
+    {
+      "QuestionID": "Q12",
+      "Question": "أنهي نتيجة تحب شغلك يساعد على تحقيقها؟",
+      "Purpose": "سؤال لاستكشاف اهتمامات الطالب ونوع المهام التي يفضلها، وليس لاختبار معرفته التقنية."
+    }
+  ],
+  "AssessmentOptions": [
+    {
+      "QuestionID": "Q01",
+      "OptionID": "Q01_A1",
+      "OptionText": "تطوير طريقة عمل التطبيق من الداخل، وتنظيم البيانات والمنطق البرمجي.",
+      "PrimaryTrack": "Backend Development",
+      "SecondaryTrack": "Full Stack Development",
+      "Backend Development": 3,
+      "Frontend Development": 0,
+      "Full Stack Development": 1,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q01",
+      "OptionID": "Q01_A2",
+      "OptionText": "بناء شاشات واضحة وسهلة الاستخدام وتتفاعل مع المستخدم.",
+      "PrimaryTrack": "Frontend Development",
+      "SecondaryTrack": "UI/UX Design",
+      "Backend Development": 0,
+      "Frontend Development": 3,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 1
+    },
+    {
+      "QuestionID": "Q01",
+      "OptionID": "Q01_A3",
+      "OptionText": "توصيل الواجهة بالسيرفر وقاعدة البيانات لبناء تطبيق متكامل.",
+      "PrimaryTrack": "Full Stack Development",
+      "SecondaryTrack": "Backend Development",
+      "Backend Development": 1,
+      "Frontend Development": 0,
+      "Full Stack Development": 3,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q01",
+      "OptionID": "Q01_A4",
+      "OptionText": "فهم احتياجات المستخدمين وتصميم تجربة استخدام بسيطة ومريحة.",
+      "PrimaryTrack": "UI/UX Design",
+      "SecondaryTrack": "Frontend Development",
+      "Backend Development": 0,
+      "Frontend Development": 1,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 3
+    },
+    {
+      "QuestionID": "Q02",
+      "OptionID": "Q02_A1",
+      "OptionText": "كيف يستقبل السيرفر الطلبات ويعالجها ويتعامل مع البيانات.",
+      "PrimaryTrack": "Backend Development",
+      "SecondaryTrack": "DevOps Engineering",
+      "Backend Development": 3,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 1,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q02",
+      "OptionID": "Q02_A2",
+      "OptionText": "كيف تظهر الشاشات وتتغير لما المستخدم يتفاعل معاها.",
+      "PrimaryTrack": "Frontend Development",
+      "SecondaryTrack": "UI/UX Design",
+      "Backend Development": 0,
+      "Frontend Development": 3,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 1
+    },
+    {
+      "QuestionID": "Q02",
+      "OptionID": "Q02_A3",
+      "OptionText": "كيف يعمل التطبيق على الموبايل ويتعامل مع إمكانيات الجهاز.",
+      "PrimaryTrack": "Mobile Development",
+      "SecondaryTrack": "Frontend Development",
+      "Backend Development": 0,
+      "Frontend Development": 1,
+      "Full Stack Development": 0,
+      "Mobile Development": 3,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q02",
+      "OptionID": "Q02_A4",
+      "OptionText": "كيف يتم فهم احتياجات المستخدم وترتيب خطوات استخدام التطبيق.",
+      "PrimaryTrack": "UI/UX Design",
+      "SecondaryTrack": "Frontend Development",
+      "Backend Development": 0,
+      "Frontend Development": 1,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 3
+    },
+    {
+      "QuestionID": "Q03",
+      "OptionID": "Q03_A1",
+      "OptionText": "تحليل بيانات واستخراج معلومات مفيدة منها.",
+      "PrimaryTrack": "Data Analysis",
+      "SecondaryTrack": "AI & Machine Learning",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 3,
+      "AI & Machine Learning": 1,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q03",
+      "OptionID": "Q03_A2",
+      "OptionText": "تدريب نموذج Machine Learning لاكتشاف الأنماط أو التوقع.",
+      "PrimaryTrack": "AI & Machine Learning",
+      "SecondaryTrack": "Data Analysis",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 1,
+      "AI & Machine Learning": 3,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q03",
+      "OptionID": "Q03_A3",
+      "OptionText": "فحص نظام لاكتشاف الثغرات وتحسين الحماية.",
+      "PrimaryTrack": "Cybersecurity",
+      "SecondaryTrack": "System Administration",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 3,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 1,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q03",
+      "OptionID": "Q03_A4",
+      "OptionText": "إنشاء API تسمح لتطبيقات وخدمات مختلفة بالتواصل.",
+      "PrimaryTrack": "Backend Development",
+      "SecondaryTrack": "Full Stack Development",
+      "Backend Development": 3,
+      "Frontend Development": 0,
+      "Full Stack Development": 1,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q04",
+      "OptionID": "Q04_A1",
+      "OptionText": "إعداد خدمات Cloud والتأكد إنها مستقرة وقابلة للتوسع.",
+      "PrimaryTrack": "Cloud Computing",
+      "SecondaryTrack": "DevOps Engineering",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 3,
+      "DevOps Engineering": 1,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q04",
+      "OptionID": "Q04_A2",
+      "OptionText": "أتمتة خطوات Build وTesting وDeployment.",
+      "PrimaryTrack": "DevOps Engineering",
+      "SecondaryTrack": "Cloud Computing",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 1,
+      "DevOps Engineering": 3,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q04",
+      "OptionID": "Q04_A3",
+      "OptionText": "إدارة السيرفرات وأنظمة التشغيل والشبكات وحسابات المستخدمين.",
+      "PrimaryTrack": "System Administration",
+      "SecondaryTrack": "Cybersecurity",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 1,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 3,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q04",
+      "OptionID": "Q04_A4",
+      "OptionText": "تطوير خدمات Backend وتنظيم طريقة تعاملها مع البيانات والطلبات.",
+      "PrimaryTrack": "Backend Development",
+      "SecondaryTrack": "Cloud Computing",
+      "Backend Development": 3,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 1,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q05",
+      "OptionID": "Q05_A1",
+      "OptionText": "تحسين سرعة التطبيق وطريقة عمل APIs والتعامل مع البيانات.",
+      "PrimaryTrack": "Backend Development",
+      "SecondaryTrack": "DevOps Engineering",
+      "Backend Development": 3,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 1,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q05",
+      "OptionID": "Q05_A2",
+      "OptionText": "تحسين شكل الشاشات وترتيبها وسهولة التنقل بينها.",
+      "PrimaryTrack": "UI/UX Design",
+      "SecondaryTrack": "Frontend Development",
+      "Backend Development": 0,
+      "Frontend Development": 1,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 3
+    },
+    {
+      "QuestionID": "Q05",
+      "OptionID": "Q05_A3",
+      "OptionText": "تحسين أداء التطبيق وتجربته على أنواع مختلفة من الموبايلات.",
+      "PrimaryTrack": "Mobile Development",
+      "SecondaryTrack": "Frontend Development",
+      "Backend Development": 0,
+      "Frontend Development": 1,
+      "Full Stack Development": 0,
+      "Mobile Development": 3,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q05",
+      "OptionID": "Q05_A4",
+      "OptionText": "إضافة تقارير وتحليلات تساعد على فهم البيانات واتخاذ قرارات.",
+      "PrimaryTrack": "Data Analysis",
+      "SecondaryTrack": "AI & Machine Learning",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 3,
+      "AI & Machine Learning": 1,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q06",
+      "OptionID": "Q06_A1",
+      "OptionText": "تطوير ميزة AI تقدم نتيجة مفيدة ويمكن الاعتماد عليها.",
+      "PrimaryTrack": "AI & Machine Learning",
+      "SecondaryTrack": "Data Analysis",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 1,
+      "AI & Machine Learning": 3,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q06",
+      "OptionID": "Q06_A2",
+      "OptionText": "تحسين أمان تطبيق وتقليل الثغرات والمخاطر فيه.",
+      "PrimaryTrack": "Cybersecurity",
+      "SecondaryTrack": "System Administration",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 3,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 1,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q06",
+      "OptionID": "Q06_A3",
+      "OptionText": "إنشاء تطبيق ويب متكامل من الواجهة لحد قاعدة البيانات.",
+      "PrimaryTrack": "Full Stack Development",
+      "SecondaryTrack": "Backend Development",
+      "Backend Development": 1,
+      "Frontend Development": 0,
+      "Full Stack Development": 3,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q06",
+      "OptionID": "Q06_A4",
+      "OptionText": "تجهيز بيئة Cloud مستقرة تقدر تستوعب زيادة المستخدمين.",
+      "PrimaryTrack": "Cloud Computing",
+      "SecondaryTrack": "DevOps Engineering",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 3,
+      "DevOps Engineering": 1,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q07",
+      "OptionID": "Q07_A1",
+      "OptionText": "عطل في سيرفر أو نظام تشغيل أو شبكة.",
+      "PrimaryTrack": "System Administration",
+      "SecondaryTrack": "Cloud Computing",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 1,
+      "DevOps Engineering": 0,
+      "System Administration": 3,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q07",
+      "OptionID": "Q07_A2",
+      "OptionText": "مشكلة في Deployment Pipeline أو تشغيل Containers.",
+      "PrimaryTrack": "DevOps Engineering",
+      "SecondaryTrack": "Cloud Computing",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 1,
+      "DevOps Engineering": 3,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q07",
+      "OptionID": "Q07_A3",
+      "OptionText": "خطوات استخدام مربكة أو واجهة مش واضحة للمستخدم.",
+      "PrimaryTrack": "UI/UX Design",
+      "SecondaryTrack": "Frontend Development",
+      "Backend Development": 0,
+      "Frontend Development": 1,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 3
+    },
+    {
+      "QuestionID": "Q07",
+      "OptionID": "Q07_A4",
+      "OptionText": "مشكلة في تطبيق موبايل بسبب الجهاز أو طريقة التنقل بين الشاشات.",
+      "PrimaryTrack": "Mobile Development",
+      "SecondaryTrack": "Frontend Development",
+      "Backend Development": 0,
+      "Frontend Development": 1,
+      "Full Stack Development": 0,
+      "Mobile Development": 3,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q08",
+      "OptionID": "Q08_A1",
+      "OptionText": "تقنيات Frontend وطريقة عمل المتصفح وتحسين سهولة الوصول.",
+      "PrimaryTrack": "Frontend Development",
+      "SecondaryTrack": "UI/UX Design",
+      "Backend Development": 0,
+      "Frontend Development": 3,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 1
+    },
+    {
+      "QuestionID": "Q08",
+      "OptionID": "Q08_A2",
+      "OptionText": "تقنيات Backend وواجهات APIs وقواعد البيانات.",
+      "PrimaryTrack": "Backend Development",
+      "SecondaryTrack": "Full Stack Development",
+      "Backend Development": 3,
+      "Frontend Development": 0,
+      "Full Stack Development": 1,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q08",
+      "OptionID": "Q08_A3",
+      "OptionText": "منصات Cloud وإعداد البنية التحتية والخدمات السحابية.",
+      "PrimaryTrack": "Cloud Computing",
+      "SecondaryTrack": "DevOps Engineering",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 3,
+      "DevOps Engineering": 1,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q08",
+      "OptionID": "Q08_A4",
+      "OptionText": "تحليل البيانات والإحصاء وعرض النتائج بصريًا (Data Visualization).",
+      "PrimaryTrack": "Data Analysis",
+      "SecondaryTrack": "AI & Machine Learning",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 3,
+      "AI & Machine Learning": 1,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q09",
+      "OptionID": "Q09_A1",
+      "OptionText": "دراسة احتياجات المستخدمين وتحويلها لتصميمات أفضل.",
+      "PrimaryTrack": "UI/UX Design",
+      "SecondaryTrack": "Frontend Development",
+      "Backend Development": 0,
+      "Frontend Development": 1,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 3
+    },
+    {
+      "QuestionID": "Q09",
+      "OptionID": "Q09_A2",
+      "OptionText": "تطوير وصيانة وظائف Backend اللي التطبيق بيعتمد عليها.",
+      "PrimaryTrack": "Backend Development",
+      "SecondaryTrack": "Full Stack Development",
+      "Backend Development": 3,
+      "Frontend Development": 0,
+      "Full Stack Development": 1,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q09",
+      "OptionID": "Q09_A3",
+      "OptionText": "حماية الأنظمة ومراجعة الأنشطة المشبوهة.",
+      "PrimaryTrack": "Cybersecurity",
+      "SecondaryTrack": "System Administration",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 3,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 1,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q09",
+      "OptionID": "Q09_A4",
+      "OptionText": "إدارة البنية التحتية وأتمتة إصدار التحديثات.",
+      "PrimaryTrack": "DevOps Engineering",
+      "SecondaryTrack": "Cloud Computing",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 1,
+      "DevOps Engineering": 3,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q10",
+      "OptionID": "Q10_A1",
+      "OptionText": "تطبيق موبايل يساعد في حل مشكلة من الحياة اليومية.",
+      "PrimaryTrack": "Mobile Development",
+      "SecondaryTrack": "Full Stack Development",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 1,
+      "Mobile Development": 3,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q10",
+      "OptionID": "Q10_A2",
+      "OptionText": "موقع تفاعلي بتصميم واضح وسهل الاستخدام.",
+      "PrimaryTrack": "Frontend Development",
+      "SecondaryTrack": "UI/UX Design",
+      "Backend Development": 0,
+      "Frontend Development": 3,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 1
+    },
+    {
+      "QuestionID": "Q10",
+      "OptionID": "Q10_A3",
+      "OptionText": "Dashboard تعرض البيانات بشكل يساعد على اتخاذ قرارات.",
+      "PrimaryTrack": "Data Analysis",
+      "SecondaryTrack": "AI & Machine Learning",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 3,
+      "AI & Machine Learning": 1,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q10",
+      "OptionID": "Q10_A4",
+      "OptionText": "أداة تستخدم AI لمساعدة الناس في إنجاز مهمة معينة.",
+      "PrimaryTrack": "AI & Machine Learning",
+      "SecondaryTrack": "Full Stack Development",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 1,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 3,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q11",
+      "OptionID": "Q11_A1",
+      "OptionText": "تطوير منتج ويب متكامل يشمل الواجهة والسيرفر وقاعدة البيانات.",
+      "PrimaryTrack": "Full Stack Development",
+      "SecondaryTrack": "Backend Development",
+      "Backend Development": 1,
+      "Frontend Development": 0,
+      "Full Stack Development": 3,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q11",
+      "OptionID": "Q11_A2",
+      "OptionText": "تصميم شكل المنتج وطريقة استخدامه وتنظيم شاشاته.",
+      "PrimaryTrack": "UI/UX Design",
+      "SecondaryTrack": "Frontend Development",
+      "Backend Development": 0,
+      "Frontend Development": 1,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 3
+    },
+    {
+      "QuestionID": "Q11",
+      "OptionID": "Q11_A3",
+      "OptionText": "اختبار أمان التطبيق واكتشاف نقاط الضعف فيه.",
+      "PrimaryTrack": "Cybersecurity",
+      "SecondaryTrack": "DevOps Engineering",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 3,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 1,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q11",
+      "OptionID": "Q11_A4",
+      "OptionText": "إعداد السيرفرات وإدارة المستخدمين وصيانة الأنظمة.",
+      "PrimaryTrack": "System Administration",
+      "SecondaryTrack": "Cloud Computing",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 1,
+      "DevOps Engineering": 0,
+      "System Administration": 3,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q12",
+      "OptionID": "Q12_A1",
+      "OptionText": "تقديم API مستقرة وسهلة الاستخدام والصيانة.",
+      "PrimaryTrack": "Backend Development",
+      "SecondaryTrack": "Full Stack Development",
+      "Backend Development": 3,
+      "Frontend Development": 0,
+      "Full Stack Development": 1,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q12",
+      "OptionID": "Q12_A2",
+      "OptionText": "توفير تجربة ويب سهلة وواضحة وتناسب أكبر عدد من المستخدمين.",
+      "PrimaryTrack": "Frontend Development",
+      "SecondaryTrack": "UI/UX Design",
+      "Backend Development": 0,
+      "Frontend Development": 3,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 1
+    },
+    {
+      "QuestionID": "Q12",
+      "OptionID": "Q12_A3",
+      "OptionText": "تشغيل منصة Cloud مستقرة مع متابعة أدائها والاستعداد للأعطال.",
+      "PrimaryTrack": "Cloud Computing",
+      "SecondaryTrack": "DevOps Engineering",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 3,
+      "DevOps Engineering": 1,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q12",
+      "OptionID": "Q12_A4",
+      "OptionText": "تجهيز طريقة آلية ومتكررة لإصدار التحديثات بأقل تدخل يدوي.",
+      "PrimaryTrack": "DevOps Engineering",
+      "SecondaryTrack": "Cloud Computing",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 1,
+      "DevOps Engineering": 3,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q01",
+      "OptionID": "Q01_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q02",
+      "OptionID": "Q02_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q03",
+      "OptionID": "Q03_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q04",
+      "OptionID": "Q04_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q05",
+      "OptionID": "Q05_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q06",
+      "OptionID": "Q06_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q07",
+      "OptionID": "Q07_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q08",
+      "OptionID": "Q08_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q09",
+      "OptionID": "Q09_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q10",
+      "OptionID": "Q10_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q11",
+      "OptionID": "Q11_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    },
+    {
+      "QuestionID": "Q12",
+      "OptionID": "Q12_A5",
+      "OptionText": "مش متأكد حاليًا؛ مفيش اختيار من دول بيعبر عن اهتماماتي.",
+      "PrimaryTrack": "No clear preference",
+      "SecondaryTrack": "No clear preference",
+      "Backend Development": 0,
+      "Frontend Development": 0,
+      "Full Stack Development": 0,
+      "Mobile Development": 0,
+      "Data Analysis": 0,
+      "AI & Machine Learning": 0,
+      "Cybersecurity": 0,
+      "Cloud Computing": 0,
+      "DevOps Engineering": 0,
+      "System Administration": 0,
+      "UI/UX Design": 0
+    }
+  ],
+  "AssessmentScoring": [
+    {
+      "Topic": "Scoring model",
+      "Rule": "كل إجابة مختارة تضيف 3 نقاط للتراك الأساسي ونقطة واحدة لتراك مرتبط. باقي التراكات تحصل على 0 لهذه الإجابة."
+    },
+    {
+      "Topic": "Normalization",
+      "Rule": "لكل تراك، احسب أقصى نقاط ممكنة بجمع أعلى وزن يحصل عليه هذا التراك من اختيارات كل سؤال. اقسم نقاط الطالب التي حصل عليها على هذا الحد الأقصى ثم اضرب في 100. لا تستخدم 3 × عدد الأسئلة إلا إذا كان ذلك هو الحد الأقصى الفعلي للتراك."
+    },
+    {
+      "Topic": "Recommendation",
+      "Rule": "رشّح التراك صاحب أعلى نتيجة بعد توحيدها إلى نسبة مئوية. عند التعادل، استخدم SortOrder الخاص بالتراك لكسر التعادل بشكل ثابت."
+    },
+    {
+      "Topic": "No clear direction",
+      "Rule": "إذا كانت نتيجة كل التراكات 0، مثل اختيار «لسه مش متأكد» في كل الأسئلة، فلا ترشّح تراكًا؛ واترك للطالب اختيار التراك يدويًا. يجب اختبار توازن الإجابات والنتائج مع عينة من الطلاب قبل اعتماد التقييم."
+    },
+    {
+      "Topic": "Important limitation",
+      "Rule": "هذا تقييم مبدئي للاهتمامات وليس اختبارًا نفسيًا أو مقياسًا علميًا معتمدًا. يجب تجربته مع الطلاب ومراجعة توازن الاختيارات والنتائج وضبط الأوزان قبل الإطلاق."
+    },
+    {
+      "Topic": "Attempt policy",
+      "Rule": "لكل طالب محاولة تقييم واحدة يمكن استكمالها إذا توقف في المنتصف. ويمكن للطالب تغيير التراك الأساسي لاحقًا من الملف الشخصي دون إعادة التقييم."
+    },
+    {
+      "Topic": "Minimum informative answers",
+      "Rule": "لا تُصدر توصية بتراك قبل أن يجيب الطالب عن 6 أسئلة ذات دلالة على الأقل. اختيار «لسه مش متأكد» لا يُحسب إجابة ذات دلالة. يمكن حفظ المحاولة واستكمالها لاحقًا."
+    },
+    {
+      "Topic": "Partial-attempt normalization",
+      "Rule": "عند الإجابة عن 6 أسئلة ذات دلالة أو أكثر، احسب الحد الأقصى الممكن لكل تراك باستخدام الأسئلة التي تمت الإجابة عنها فقط. لكل سؤال تمت الإجابة عنه، خذ أعلى وزن يمكن أن يحصل عليه التراك من اختيارات هذا السؤال، ثم اجمع الحدود. اقسم النقاط المكتسبة على هذا المجموع واضرب في 100. تجاهل الأسئلة غير المجابة والاختيارات المحايدة في النقاط والحد الأقصى معًا. إذا كان الحد الأقصى لتراك ما يساوي صفرًا، تكون نتيجته 0."
+    },
+    {
+      "Topic": "Insufficient answers",
+      "Rule": "إذا كانت الإجابات ذات الدلالة أقل من 6، احفظ المحاولة ولا تصدر توصية بعد. اطلب من الطالب استكمال التقييم."
+    },
+    {
+      "Topic": "Pilot requirement",
+      "Rule": "الحد الأدنى البالغ 6 إجابات هو إجراء احترازي لتجنب التوصية بناءً على معلومات قليلة. يجب التحقق منه من خلال تجربة فعلية مع الطلاب ومراجعة توزيع التوصيات، ولا يتم تعديله إلا بناءً على النتائج."
+    }
+  ],
+  "AssessmentBalance": [
+    {
+      "TrackName": "Backend Development",
+      "PrimaryOptions": 8,
+      "QuestionsWithPrimaryOption": 8,
+      "QuestionsWithAnyWeight": 10,
+      "MaximumPossiblePointsAcross12Questions": 26,
+      "PrimaryOptionShare": 0.167,
+      "MinimumInformativeAnswersToRecommend": 6
+    },
+    {
+      "TrackName": "Frontend Development",
+      "PrimaryOptions": 5,
+      "QuestionsWithPrimaryOption": 5,
+      "QuestionsWithAnyWeight": 9,
+      "MaximumPossiblePointsAcross12Questions": 19,
+      "PrimaryOptionShare": 0.104,
+      "MinimumInformativeAnswersToRecommend": 6
+    },
+    {
+      "TrackName": "Full Stack Development",
+      "PrimaryOptions": 3,
+      "QuestionsWithPrimaryOption": 3,
+      "QuestionsWithAnyWeight": 8,
+      "MaximumPossiblePointsAcross12Questions": 14,
+      "PrimaryOptionShare": 0.062,
+      "MinimumInformativeAnswersToRecommend": 6
+    },
+    {
+      "TrackName": "Mobile Development",
+      "PrimaryOptions": 4,
+      "QuestionsWithPrimaryOption": 4,
+      "QuestionsWithAnyWeight": 4,
+      "MaximumPossiblePointsAcross12Questions": 12,
+      "PrimaryOptionShare": 0.083,
+      "MinimumInformativeAnswersToRecommend": 6
+    },
+    {
+      "TrackName": "Data Analysis",
+      "PrimaryOptions": 4,
+      "QuestionsWithPrimaryOption": 4,
+      "QuestionsWithAnyWeight": 5,
+      "MaximumPossiblePointsAcross12Questions": 13,
+      "PrimaryOptionShare": 0.083,
+      "MinimumInformativeAnswersToRecommend": 6
+    },
+    {
+      "TrackName": "AI & Machine Learning",
+      "PrimaryOptions": 3,
+      "QuestionsWithPrimaryOption": 3,
+      "QuestionsWithAnyWeight": 5,
+      "MaximumPossiblePointsAcross12Questions": 11,
+      "PrimaryOptionShare": 0.062,
+      "MinimumInformativeAnswersToRecommend": 6
+    },
+    {
+      "TrackName": "Cybersecurity",
+      "PrimaryOptions": 4,
+      "QuestionsWithPrimaryOption": 4,
+      "QuestionsWithAnyWeight": 5,
+      "MaximumPossiblePointsAcross12Questions": 13,
+      "PrimaryOptionShare": 0.083,
+      "MinimumInformativeAnswersToRecommend": 6
+    },
+    {
+      "TrackName": "Cloud Computing",
+      "PrimaryOptions": 4,
+      "QuestionsWithPrimaryOption": 4,
+      "QuestionsWithAnyWeight": 7,
+      "MaximumPossiblePointsAcross12Questions": 15,
+      "PrimaryOptionShare": 0.083,
+      "MinimumInformativeAnswersToRecommend": 6
+    },
+    {
+      "TrackName": "DevOps Engineering",
+      "PrimaryOptions": 4,
+      "QuestionsWithPrimaryOption": 4,
+      "QuestionsWithAnyWeight": 9,
+      "MaximumPossiblePointsAcross12Questions": 17,
+      "PrimaryOptionShare": 0.083,
+      "MinimumInformativeAnswersToRecommend": 6
+    },
+    {
+      "TrackName": "System Administration",
+      "PrimaryOptions": 3,
+      "QuestionsWithPrimaryOption": 3,
+      "QuestionsWithAnyWeight": 6,
+      "MaximumPossiblePointsAcross12Questions": 12,
+      "PrimaryOptionShare": 0.062,
+      "MinimumInformativeAnswersToRecommend": 6
+    },
+    {
+      "TrackName": "UI/UX Design",
+      "PrimaryOptions": 6,
+      "QuestionsWithPrimaryOption": 6,
+      "QuestionsWithAnyWeight": 9,
+      "MaximumPossiblePointsAcross12Questions": 21,
+      "PrimaryOptionShare": 0.125,
+      "MinimumInformativeAnswersToRecommend": 6
+    }
+  ],
+  "QualityAudit": [
+    {
+      "Status": "PASS",
+      "Area": "Approved tracks",
+      "Finding": "All 11 approved tracks are present; Game Development is absent.",
+      "RecommendedAction": "Keep the approved list stable unless the product scope changes."
+    },
+    {
+      "Status": "PASS",
+      "Area": "Catalog language",
+      "Finding": "Track names, skill names, descriptions, roadmap phases, and assessment options are in English.",
+      "RecommendedAction": "Keep catalog content English; this does not change the Arabic-only product UI."
+    },
+    {
+      "Status": "PASS",
+      "Area": "Skill references",
+      "Finding": "Every TrackSkills SkillName maps to an existing Skills record.",
+      "RecommendedAction": "Enforce FK constraints when implementing TrackSkill."
+    },
+    {
+      "Status": "PASS",
+      "Area": "Track references",
+      "Finding": "Every TrackSkills and Roadmaps TrackName maps to one of the 11 approved tracks.",
+      "RecommendedAction": "Enforce FK constraints when seeding."
+    },
+    {
+      "Status": "PASS",
+      "Area": "Roadmap structure",
+      "Finding": "Each track has six ordered roadmap phases.",
+      "RecommendedAction": "Keep roadmaps shared and self-paced."
+    },
+    {
+      "Status": "FIXED",
+      "Area": "Backend skill sprawl",
+      "Finding": "Reduced Backend Development from 55 linked skills to a smaller curated set with Core, Recommended, and Optional priorities.",
+      "RecommendedAction": "Treat language/framework choices as alternatives, not a checklist students must learn all at once."
+    },
+    {
+      "Status": "FIXED",
+      "Area": "Backend roadmap consistency",
+      "Finding": "Rewrote the six phases with clearer sequence, outcomes, and names that align more closely with the catalog.",
+      "RecommendedAction": "Keep practical outcomes project-based and verifiable."
+    },
+    {
+      "Status": "FIXED",
+      "Area": "Assessment overconfidence",
+      "Finding": "Added a minimum of six informative answers before producing a recommendation; neutral answers do not count.",
+      "RecommendedAction": "Allow saving and resuming incomplete attempts."
+    },
+    {
+      "Status": "FIXED",
+      "Area": "Partial-attempt scoring",
+      "Finding": "Normalization now uses only answered informative questions, avoiding penalties for unanswered questions.",
+      "RecommendedAction": "Implement the exact rule in AssessmentScoring."
+    },
+    {
+      "Status": "REVIEW",
+      "Area": "Assessment distribution",
+      "Finding": "Primary option counts still vary by track because each question offers only four scored choices across eleven tracks.",
+      "RecommendedAction": "Review pilot result distribution; do not force artificial equal counts if it makes options less truthful."
+    },
+    {
+      "Status": "REVIEW",
+      "Area": "Recommendation quality",
+      "Finding": "A six-answer minimum reduces one-answer bias but does not prove the assessment is psychometrically validated.",
+      "RecommendedAction": "Pilot with diverse CS students and review false/weak recommendations."
+    },
+    {
+      "Status": "REVIEW",
+      "Area": "Technology lifecycle",
+      "Finding": "Cloud, AI, DevOps, and frontend tools change quickly.",
+      "RecommendedAction": "Review technology maintenance and local job relevance twice yearly."
+    },
+    {
+      "Status": "REVIEW",
+      "Area": "Roadmap depth",
+      "Finding": "Roadmaps contain phases, topics, and practical outcomes, but not curated learning links or detailed project rubrics.",
+      "RecommendedAction": "Add verified resources and rubrics in Semester 2."
+    },
+    {
+      "Status": "REVIEW",
+      "Area": "Skill levels",
+      "Finding": "Suggested levels are editorial guidance, not measured proficiency or strict prerequisites.",
+      "RecommendedAction": "Display as guidance only."
+    },
+    {
+      "Status": "NOT IN DB",
+      "Area": "Schema readiness",
+      "Finding": "Backend currently has Track and Skill, but no TrackSkill, Roadmap, or Assessment entities.",
+      "RecommendedAction": "Do not import until schema, constraints, and idempotent seed behavior are implemented."
+    }
+  ]
+}

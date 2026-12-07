@@ -155,6 +155,100 @@ namespace Skillio.Data.Migrations
                     b.ToTable("AspNetUserTokens", (string)null);
                 });
 
+            modelBuilder.Entity("Skillio.Data.Entities.AssessmentAttempt", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<DateTime?>("CompletedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("RecommendationReason")
+                        .HasMaxLength(1000)
+                        .HasColumnType("nvarchar(1000)");
+
+                    b.Property<decimal?>("RecommendationScore")
+                        .HasPrecision(5, 2)
+                        .HasColumnType("decimal(5,2)");
+
+                    b.Property<int?>("RecommendedTrackId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("StartedAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<string>("Status")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<string>("UserId")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(450)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("RecommendedTrackId");
+
+                    b.HasIndex("UserId")
+                        .IsUnique();
+
+                    b.ToTable("AssessmentAttempts", null, t =>
+                        {
+                            t.HasCheckConstraint("CK_AssessmentAttempts_RecommendationScore", "[RecommendationScore] IS NULL OR ([RecommendationScore] >= 0 AND [RecommendationScore] <= 100)");
+                        });
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.AssessmentQuestion", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<bool>("IsActive")
+                        .HasColumnType("bit");
+
+                    b.Property<int>("SortOrder")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Text")
+                        .IsRequired()
+                        .HasMaxLength(1000)
+                        .HasColumnType("nvarchar(1000)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("SortOrder");
+
+                    b.ToTable("AssessmentQuestions", (string)null);
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.AttemptAnswer", b =>
+                {
+                    b.Property<int>("AttemptId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("QuestionId")
+                        .HasColumnType("int");
+
+                    b.Property<DateTime>("AnsweredAt")
+                        .HasColumnType("datetime2");
+
+                    b.Property<int>("SelectedOptionId")
+                        .HasColumnType("int");
+
+                    b.HasKey("AttemptId", "QuestionId");
+
+                    b.HasIndex("QuestionId", "SelectedOptionId");
+
+                    b.ToTable("AttemptAnswers", (string)null);
+                });
+
             modelBuilder.Entity("Skillio.Data.Entities.EmailCode", b =>
                 {
                     b.Property<int>("Id")
@@ -193,6 +287,115 @@ namespace Skillio.Data.Migrations
                     b.HasIndex("UserId", "Purpose");
 
                     b.ToTable("EmailCodes");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.OptionTrackWeight", b =>
+                {
+                    b.Property<int>("QuestionOptionId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("TrackId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("Weight")
+                        .HasColumnType("int");
+
+                    b.HasKey("QuestionOptionId", "TrackId");
+
+                    b.HasIndex("TrackId");
+
+                    b.ToTable("OptionTrackWeights", null, t =>
+                        {
+                            t.HasCheckConstraint("CK_OptionTrackWeights_Weight", "[Weight] > 0 AND [Weight] <= 100");
+                        });
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.QuestionOption", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<bool>("IsNeutral")
+                        .HasColumnType("bit");
+
+                    b.Property<int>("QuestionId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("SortOrder")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Text")
+                        .IsRequired()
+                        .HasMaxLength(500)
+                        .HasColumnType("nvarchar(500)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("QuestionId", "SortOrder")
+                        .IsUnique();
+
+                    b.ToTable("QuestionOptions", (string)null);
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.RoadmapPhase", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("SortOrder")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("TrackId")
+                        .HasColumnType("int");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("TrackId");
+
+                    b.ToTable("RoadmapPhases");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.RoadmapStep", b =>
+                {
+                    b.Property<int>("Id")
+                        .ValueGeneratedOnAdd()
+                        .HasColumnType("int");
+
+                    SqlServerPropertyBuilderExtensions.UseIdentityColumn(b.Property<int>("Id"));
+
+                    b.Property<string>("Description")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.Property<int>("RoadmapPhaseId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("SortOrder")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Title")
+                        .IsRequired()
+                        .HasColumnType("nvarchar(max)");
+
+                    b.HasKey("Id");
+
+                    b.HasIndex("RoadmapPhaseId");
+
+                    b.ToTable("RoadmapSteps");
                 });
 
             modelBuilder.Entity("Skillio.Data.Entities.Skill", b =>
@@ -317,6 +520,31 @@ namespace Skillio.Data.Migrations
                         .IsUnique();
 
                     b.ToTable("Tracks");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.TrackSkill", b =>
+                {
+                    b.Property<int>("TrackId")
+                        .HasColumnType("int");
+
+                    b.Property<int>("SkillId")
+                        .HasColumnType("int");
+
+                    b.Property<string>("Level")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.Property<string>("Priority")
+                        .IsRequired()
+                        .HasMaxLength(20)
+                        .HasColumnType("nvarchar(20)");
+
+                    b.HasKey("TrackId", "SkillId");
+
+                    b.HasIndex("SkillId");
+
+                    b.ToTable("TrackSkills", (string)null);
                 });
 
             modelBuilder.Entity("Skillio.Data.Entities.User", b =>
@@ -455,6 +683,52 @@ namespace Skillio.Data.Migrations
                         .IsRequired();
                 });
 
+            modelBuilder.Entity("Skillio.Data.Entities.AssessmentAttempt", b =>
+                {
+                    b.HasOne("Skillio.Data.Entities.Track", "RecommendedTrack")
+                        .WithMany("RecommendedAssessmentAttempts")
+                        .HasForeignKey("RecommendedTrackId")
+                        .OnDelete(DeleteBehavior.Restrict);
+
+                    b.HasOne("Skillio.Data.Entities.User", "User")
+                        .WithMany("AssessmentAttempts")
+                        .HasForeignKey("UserId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("RecommendedTrack");
+
+                    b.Navigation("User");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.AttemptAnswer", b =>
+                {
+                    b.HasOne("Skillio.Data.Entities.AssessmentAttempt", "Attempt")
+                        .WithMany("Answers")
+                        .HasForeignKey("AttemptId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("Skillio.Data.Entities.AssessmentQuestion", "Question")
+                        .WithMany("AttemptAnswers")
+                        .HasForeignKey("QuestionId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("Skillio.Data.Entities.QuestionOption", "SelectedOption")
+                        .WithMany("AttemptAnswers")
+                        .HasForeignKey("QuestionId", "SelectedOptionId")
+                        .HasPrincipalKey("QuestionId", "Id")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Attempt");
+
+                    b.Navigation("Question");
+
+                    b.Navigation("SelectedOption");
+                });
+
             modelBuilder.Entity("Skillio.Data.Entities.EmailCode", b =>
                 {
                     b.HasOne("Skillio.Data.Entities.User", "User")
@@ -464,6 +738,58 @@ namespace Skillio.Data.Migrations
                         .IsRequired();
 
                     b.Navigation("User");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.OptionTrackWeight", b =>
+                {
+                    b.HasOne("Skillio.Data.Entities.QuestionOption", "QuestionOption")
+                        .WithMany("TrackWeights")
+                        .HasForeignKey("QuestionOptionId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("Skillio.Data.Entities.Track", "Track")
+                        .WithMany("OptionTrackWeights")
+                        .HasForeignKey("TrackId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("QuestionOption");
+
+                    b.Navigation("Track");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.QuestionOption", b =>
+                {
+                    b.HasOne("Skillio.Data.Entities.AssessmentQuestion", "Question")
+                        .WithMany("Options")
+                        .HasForeignKey("QuestionId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Question");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.RoadmapPhase", b =>
+                {
+                    b.HasOne("Skillio.Data.Entities.Track", "Track")
+                        .WithMany("RoadmapPhases")
+                        .HasForeignKey("TrackId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("Track");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.RoadmapStep", b =>
+                {
+                    b.HasOne("Skillio.Data.Entities.RoadmapPhase", "RoadmapPhase")
+                        .WithMany("Steps")
+                        .HasForeignKey("RoadmapPhaseId")
+                        .OnDelete(DeleteBehavior.Cascade)
+                        .IsRequired();
+
+                    b.Navigation("RoadmapPhase");
                 });
 
             modelBuilder.Entity("Skillio.Data.Entities.StudentProfile", b =>
@@ -503,9 +829,70 @@ namespace Skillio.Data.Migrations
                     b.Navigation("User");
                 });
 
+            modelBuilder.Entity("Skillio.Data.Entities.TrackSkill", b =>
+                {
+                    b.HasOne("Skillio.Data.Entities.Skill", "Skill")
+                        .WithMany("TrackSkills")
+                        .HasForeignKey("SkillId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.HasOne("Skillio.Data.Entities.Track", "Track")
+                        .WithMany("TrackSkills")
+                        .HasForeignKey("TrackId")
+                        .OnDelete(DeleteBehavior.Restrict)
+                        .IsRequired();
+
+                    b.Navigation("Skill");
+
+                    b.Navigation("Track");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.AssessmentAttempt", b =>
+                {
+                    b.Navigation("Answers");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.AssessmentQuestion", b =>
+                {
+                    b.Navigation("AttemptAnswers");
+
+                    b.Navigation("Options");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.QuestionOption", b =>
+                {
+                    b.Navigation("AttemptAnswers");
+
+                    b.Navigation("TrackWeights");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.RoadmapPhase", b =>
+                {
+                    b.Navigation("Steps");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.Skill", b =>
+                {
+                    b.Navigation("TrackSkills");
+                });
+
             modelBuilder.Entity("Skillio.Data.Entities.Track", b =>
                 {
+                    b.Navigation("OptionTrackWeights");
+
+                    b.Navigation("RecommendedAssessmentAttempts");
+
+                    b.Navigation("RoadmapPhases");
+
                     b.Navigation("StudentProfiles");
+
+                    b.Navigation("TrackSkills");
+                });
+
+            modelBuilder.Entity("Skillio.Data.Entities.User", b =>
+                {
+                    b.Navigation("AssessmentAttempts");
                 });
 #pragma warning restore 612, 618
         }

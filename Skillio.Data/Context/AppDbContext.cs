@@ -1,4 +1,3 @@
-﻿
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using Skillio.Data.Entities;
@@ -17,6 +16,9 @@ public class AppDbContext : IdentityDbContext<User>
     public DbSet<Track> Tracks => Set<Track>();
     public DbSet<Skill> Skills => Set<Skill>();
     public DbSet<StudentSkill> StudentSkills => Set<StudentSkill>();
+    public DbSet<TrackSkill> TrackSkills => Set<TrackSkill>();
+    public DbSet<RoadmapPhase> RoadmapPhases => Set<RoadmapPhase>();
+    public DbSet<RoadmapStep> RoadmapSteps => Set<RoadmapStep>();
 
     protected override void OnModelCreating(ModelBuilder builder)
     {
@@ -25,5 +27,15 @@ public class AppDbContext : IdentityDbContext<User>
         builder.ApplyConfigurationsFromAssembly(
             typeof(AppDbContext).Assembly);
     }
+
+    public DbSet<AssessmentQuestion> AssessmentQuestions => Set<AssessmentQuestion>();
+
+    public DbSet<QuestionOption> QuestionOptions => Set<QuestionOption>();
+
+    public DbSet<OptionTrackWeight> OptionTrackWeights => Set<OptionTrackWeight>();
+
+    public DbSet<AssessmentAttempt> AssessmentAttempts => Set<AssessmentAttempt>();
+
+    public DbSet<AttemptAnswer> AttemptAnswers => Set<AttemptAnswer>();
 }
 
