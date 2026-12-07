@@ -1,4 +1,4 @@
-
+﻿
 using Microsoft.AspNetCore.Identity.EntityFrameworkCore;
 using Microsoft.EntityFrameworkCore;
 using Skillio.Data.Entities;
@@ -13,6 +13,10 @@ public class AppDbContext : IdentityDbContext<User>
     }
 
     public DbSet<EmailCode> EmailCodes => Set<EmailCode>();
+    public DbSet<StudentProfile> StudentProfiles => Set<StudentProfile>();
+    public DbSet<Track> Tracks => Set<Track>();
+    public DbSet<Skill> Skills => Set<Skill>();
+    public DbSet<StudentSkill> StudentSkills => Set<StudentSkill>();
 
     protected override void OnModelCreating(ModelBuilder builder)
     {
@@ -22,3 +26,4 @@ public class AppDbContext : IdentityDbContext<User>
             typeof(AppDbContext).Assembly);
     }
 }
+
