@@ -1,0 +1,25 @@
+.profile { max-width: 760px; padding-block: var(--spacing-8); }
+.profile-card {
+  display: grid;
+  gap: var(--spacing-4);
+  margin-bottom: var(--spacing-6);
+  padding: var(--spacing-6);
+  background: var(--color-surface);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-xl);
+}
+.profile label { display: grid; gap: var(--spacing-2); }
+.profile input, .profile select {
+  width: 100%;
+  padding: var(--spacing-3);
+  border: 1px solid var(--color-border);
+  border-radius: var(--radius-md);
+}
+.profile button {
+  padding: var(--spacing-3) var(--spacing-6);
+  color: var(--color-white);
+  background: var(--color-primary);
+  border: 0;
+  border-radius: var(--radius-md);
+}
+.skill-row { display: flex; align-items: center; justify-content: space-between; }
