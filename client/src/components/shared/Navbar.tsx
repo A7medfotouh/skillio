@@ -1,5 +1,4 @@
-
-import { useState } from "react";
+﻿import { useState } from "react";
 import { Link } from "react-router";
 import "./Navbar.css";
 
@@ -13,14 +12,14 @@ function Navbar() {
   return (
     <header className="navbar">
       <div className="navbar-container">
-
-        {/* Logo */}
         <Link to="/" className="navbar-logo" onClick={closeMenu}>
           <img src="/Skillio logo.png" alt="Skillio" />
         </Link>
 
-        {/* Navigation Links */}
-        <nav className={`navbar-links ${menuOpen ? "active" : ""}`}>
+        <nav
+          className={`navbar-links ${menuOpen ? "active" : ""}`}
+          aria-label="القائمة الرئيسية"
+        >
           <Link to="/" className="active" onClick={closeMenu}>
             الرئيسية
           </Link>
@@ -29,16 +28,15 @@ function Navbar() {
             التراكات
           </Link>
 
-          <a href="#how-it-works" onClick={closeMenu}>
+          <a href="#how-we-work" onClick={closeMenu}>
             إزاي بنشتغل
           </a>
 
-          <a href="#faq" onClick={closeMenu}>
-            الأسئلة
+          <a href="#passion-test" onClick={closeMenu}>
+            اختبار تحديد المسار
           </a>
         </nav>
 
-        {/* Login & Signup */}
         <div className="navbar-actions">
           <Link to="/login" className="navbar-login" onClick={closeMenu}>
             سجّل دخولك
@@ -50,11 +48,10 @@ function Navbar() {
           </Link>
         </div>
 
-        {/* Mobile Menu Button */}
         <button
           className="navbar-menu-button"
           type="button"
-          aria-label="Toggle navigation menu"
+          aria-label="فتح أو إغلاق القائمة"
           aria-expanded={menuOpen}
           onClick={() => setMenuOpen(!menuOpen)}
         >
@@ -62,7 +59,6 @@ function Navbar() {
           <span />
           <span />
         </button>
-
       </div>
     </header>
   );
