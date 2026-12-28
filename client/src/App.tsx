@@ -3,7 +3,7 @@
 import { AuthProvider } from "./context/AuthContext";
 
 import Landing from "./pages/Landing";
-import Login from "./pages/Login";
+import LoginPage from "./pages/auth/LoginPage";
 import Signup from "./pages/Signup";
 import Home from "./pages/Home";
 import Tracks from "./pages/Tracks";
@@ -20,7 +20,7 @@ function App() {
       <AuthProvider>
         <Routes>
           <Route path="/" element={<Landing />} />
-          <Route path="/login" element={<Login />} />
+          <Route path="/login" element={<LoginPage />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/home" element={<Home />} />
           <Route path="/tracks" element={<Tracks />} />
