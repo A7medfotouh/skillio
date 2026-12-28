@@ -1,0 +1,212 @@
+.login-page {
+  /* Design values that differ from index.css, scoped to this page */
+  --login-brand: #5528e8;
+  --login-bg: #f8f7ff;
+  --login-border: #e5dff5;
+  --login-heading: #0b1024;
+  --login-text: #484556;
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  gap: var(--spacing-6);
+  min-height: 100vh;
+  min-height: 100dvh;
+  padding: var(--spacing-8) var(--spacing-4);
+  background: var(--login-bg);
+}
+
+.login-logo {
+  font-size: var(--font-size-3xl);
+  font-weight: 800;
+  line-height: 1.2;
+  color: var(--login-heading);
+}
+
+.login-logo span {
+  color: var(--login-brand);
+}
+
+.login-card {
+  width: 100%;
+  max-width: 510px;
+  padding: var(--spacing-8);
+  background: var(--color-surface);
+  border: 1px solid var(--login-border);
+  border-radius: var(--radius-xl);
+  box-shadow: var(--shadow-lg);
+}
+
+.login-header {
+  margin-bottom: var(--spacing-6);
+}
+
+.login-header h1 {
+  margin: 0;
+  font-size: var(--font-size-3xl);
+  color: var(--login-heading);
+}
+
+.login-header p {
+  margin: 0;
+  font-size: var(--font-size-sm);
+  color: var(--login-text);
+}
+
+.login-form {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-4);
+}
+
+.login-field {
+  display: flex;
+  flex-direction: column;
+  gap: var(--spacing-1);
+}
+
+.login-field label {
+  font-size: var(--font-size-sm);
+  font-weight: 600;
+  color: var(--login-heading);
+}
+
+.login-input {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  height: 48px;
+  padding-inline: var(--spacing-4);
+  color: var(--login-text);
+  background: var(--color-surface);
+  border: 1px solid var(--login-border);
+  transition: border-color var(--transition-fast);
+}
+
+.login-input > svg {
+  flex-shrink: 0;
+}
+
+.login-input:focus-within {
+  border-color: var(--login-brand);
+  box-shadow: 0 0 0 3px var(--color-primary-light);
+}
+
+.login-input:has([aria-invalid='true']) {
+  border-color: var(--color-danger);
+}
+
+.login-input input {
+  flex: 1;
+  min-width: 0;
+  height: 100%;
+  padding: 0;
+  font-size: var(--font-size-sm);
+  text-align: right;
+  color: var(--login-heading);
+  background: transparent;
+  border: 0;
+  outline: 0;
+}
+
+.login-input input::placeholder {
+  color: var(--login-text);
+}
+
+.login-toggle {
+  display: flex;
+  flex-shrink: 0;
+  padding: var(--spacing-1);
+  color: inherit;
+  background: none;
+  border: 0;
+}
+
+.login-field-error {
+  font-size: var(--font-size-xs);
+  color: var(--color-danger);
+}
+
+.login-alert {
+  padding: var(--spacing-3);
+  font-size: var(--font-size-sm);
+  color: var(--color-danger);
+  border: 1px solid currentColor;
+  border-radius: var(--radius-md);
+}
+
+.login-options {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--spacing-2);
+  margin-top: var(--spacing-1);
+  font-size: var(--font-size-sm);
+}
+
+.login-remember {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-2);
+  cursor: pointer;
+}
+
+.login-remember input {
+  width: 16px;
+  height: 16px;
+  margin: 0;
+  accent-color: var(--login-brand);
+}
+
+.login-options a,
+.login-footer a {
+  font-weight: 600;
+  color: var(--login-brand);
+}
+
+.login-options a:hover,
+.login-footer a:hover {
+  text-decoration: underline;
+}
+
+.login-submit {
+  height: 48px;
+  font-size: var(--font-size-sm);
+  font-weight: 700;
+  color: var(--color-white);
+  background: var(--login-brand);
+  border: 0;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-md);
+  transition: background var(--transition-fast);
+}
+
+.login-submit:hover:not(:disabled) {
+  background: var(--color-primary-dark);
+}
+
+.login-submit:disabled {
+  cursor: not-allowed;
+  opacity: 0.7;
+}
+
+.login-footer {
+  margin: var(--spacing-6) 0 0;
+  padding-top: var(--spacing-4);
+  font-size: var(--font-size-sm);
+  text-align: center;
+  color: var(--login-text);
+  border-top: 1px solid var(--login-border);
+}
+
+@media (max-width: 480px) {
+  .login-card {
+    padding: var(--spacing-6) var(--spacing-5);
+  }
+
+  .login-header h1 {
+    font-size: var(--font-size-2xl);
+  }
+}
