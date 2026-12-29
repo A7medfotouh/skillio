@@ -3,10 +3,11 @@ import { Link, Navigate } from 'react-router';
 import { useAuth } from '../hooks/useAuth';
 import { profileService } from '../services/profile.service';
 import type { StudentProfile } from '../types/profile.types';
-import './Home.css';
+import StudentLayout from '../components/student/StudentLayout';
+import { activity, chats, groups, progress } from './home.sample';
 
 function Home() {
-  const { token, logout } = useAuth();
+  const { token } = useAuth();
   const [profile, setProfile] = useState<StudentProfile | null>(null);
   const [error, setError] = useState('');
 
@@ -27,33 +28,58 @@ function Home() {
   }, [token]);
 
   if (!token) return <Navigate to="/login" replace />;
-  if (!profile) return <main className="home container">{error || 'جاري التحميل...'}</main>;
+  const trackId = profile?.mainTrackId;
 
   return (
-    <main className="home container">
-      <h1>أهلاً بيك، {profile.firstName}</h1>
-      <p>مكانك هنا تتابع تعلمك وتتواصل مع زمايلك.</p>
-      <div className="home-grid">
-        <section className="home-card">
+    <StudentLayout name={profile?.firstName ?? 'طالب'}>
+      <h1>أهلاً بيك، {profile?.firstName}</h1>
+      <p>مكانك هنا تتابع تعلمك وتتواصل مع زمايلك وتكمل خطتك.</p>
+      {error && <p role="alert">{error}</p>}
+
+      <div className="grid-2">
+        <section className="card">
           <h2>التراك بتاعك</h2>
-          <p>{profile.mainTrackName ?? 'لسه ما اخترتش تراك.'}</p>
-          <Link to={profile.mainTrackId ? `/tracks/${profile.mainTrackId}` : '/tracks'}>
-            {profile.mainTrackId ? 'عرض تفاصيل التراك' : 'اكتشف التراكات'}
-          </Link>
+          <span className="badge">التراك الحالي</span>
+          <h3>{profile?.mainTrackName ?? 'لسه ما اخترتش تراك'}</h3>
+          <Link className="btn-soft" to={trackId ? `/tracks/${trackId}` : '/tracks'}>عرض تفاصيل التراك ←</Link>
         </section>
-        <section className="home-card">
-          <h2>اتعلم مع زمايلك</h2>
-          <p>شوف الجروبات وانضم للمناسب ليك.</p>
-          <Link to="/groups">عرض الكوميونيتي</Link>
+        <section className="card">
+          <h2>كمّل من حيث وقفت</h2>
+          <span className="badge">{progress.stage}</span>
+          <h3>{progress.step}</h3>
+          <small>{progress.done} من {progress.total} خطوة مكتملة — {progress.percent}%</small>
+          <div className="progress"><span style={{ width: `${progress.percent}%` }} /></div>
+          <Link className="btn" to="/tracks">كمّل التعلم ←</Link>
         </section>
-        <section className="home-card">
-          <h2>البروفايل</h2>
-          <p>حدّث بياناتك ومهاراتك.</p>
-          <Link to="/profile">فتح البروفايل</Link>
+        <section className="card">
+          <h2>Community – اتعلم مع زمايلك</h2>
+          {groups.map((g) => (
+            <div key={g.name} className="item">
+              <div><strong>{g.name}</strong><p>{g.about}</p></div>
+              <span className="badge">{g.members}</span>
+            </div>
+          ))}
+          <Link className="btn-soft" to="/groups">عرض الكوميونيتي ←</Link>
+        </section>
+        <section className="card">
+          <h2>آخر المحادثات</h2>
+          {chats.map((c) => (
+            <div key={c.name} className="item">
+              <div><strong>{c.name}</strong><p>{c.text}</p></div>
+              <small>{c.time}</small>
+            </div>
+          ))}
+          <button type="button" className="btn-soft" disabled>فتح المحادثات ←</button>
         </section>
       </div>
-      <button type="button" onClick={logout}>تسجيل الخروج</button>
-    </main>
+
+      <h2>آخر نشاط ليك</h2>
+      <section className="card">
+        {activity.map((a) => (
+          <div key={a.text} className="item"><span>{a.text}</span><small>{a.time}</small></div>
+        ))}
+      </section>
+    </StudentLayout>
   );
 }
 

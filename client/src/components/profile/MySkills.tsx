@@ -51,7 +51,7 @@ function MySkills({ token }: { token: string }) {
     });
 
   return (
-    <section className="profile-card">
+    <section className="card">
       <h2>مهاراتي</h2>
       <label>
         إضافة مهارة
@@ -64,11 +64,11 @@ function MySkills({ token }: { token: string }) {
             ))}
         </select>
       </label>
-      <button type="button" disabled={!selected || busy} onClick={add}>إضافة</button>
+      <button type="button" className="btn" disabled={!selected || busy} onClick={add}>إضافة</button>
       {mine.map((s) => (
-        <div key={s.skillId} className="skill-row">
+        <div key={s.skillId} className="item">
           <span>{s.skillName}</span>
-          <button type="button" disabled={busy} onClick={() => remove(s.skillId)}>حذف</button>
+          <button type="button" className="btn-link" disabled={busy} onClick={() => remove(s.skillId)}>حذف</button>
         </div>
       ))}
       {error && <p role="alert">{error}</p>}
