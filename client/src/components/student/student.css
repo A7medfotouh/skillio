@@ -1,8 +1,8 @@
-.student { display: flex; min-height: 100vh; background: var(--color-primary-soft); text-align: right; }
+.student { --color-primary: #5528e8; --color-primary-soft: #f8f7ff; --color-primary-light: #eee9ff; --color-border: #e5dff5; --color-heading: #0b1024; --color-text: #484556; display: flex; min-height: 100vh; background: var(--color-primary-soft); text-align: right; }
 .sidebar { width: 240px; flex-shrink: 0; position: sticky; top: 0; height: 100vh; display: flex; flex-direction: column; gap: var(--spacing-6); padding: var(--spacing-5); background: var(--color-surface); border-left: 1px solid var(--color-border); }
 .sidebar-logo { font-size: var(--font-size-2xl); font-weight: 800; color: var(--color-primary); }
 .sidebar nav { display: grid; gap: var(--spacing-2); }
-.sidebar nav a { padding: var(--spacing-3); border-radius: var(--radius-md); color: var(--color-text); }
+.sidebar nav a { display: flex; align-items: center; gap: var(--spacing-3); padding: var(--spacing-3); border-radius: var(--radius-md); color: var(--color-text); }
 .sidebar nav a.active { background: var(--color-primary-light); color: var(--color-primary); font-weight: 700; }
 .sidebar-user { margin-top: auto; display: grid; justify-items: start; gap: var(--spacing-2); border-top: 1px solid var(--color-border); padding-top: var(--spacing-4); }
 .student-main { flex: 1; width: 100%; max-width: 900px; margin-inline: auto; padding: var(--spacing-8) var(--spacing-5); }
@@ -23,7 +23,14 @@
 .student label { display: grid; gap: var(--spacing-2); font-weight: 600; }
 .student input, .student select { width: 100%; padding: var(--spacing-3); background: var(--color-surface); border: 1px solid var(--color-border); border-radius: var(--radius-md); }
 .student input:disabled { background: var(--color-surface-secondary); }
+.field-error { font-size: var(--font-size-xs); font-weight: 400; color: var(--color-danger); }
+.student input[aria-invalid='true'] { border-color: var(--color-danger); }
+.student input:focus-visible, .student select:focus-visible { outline: 2px solid var(--color-primary); }
+.student button:disabled { cursor: not-allowed; opacity: 0.6; }
+.btn-link { display: inline-flex; align-items: center; gap: var(--spacing-2); }
 @media (max-width: 760px) {
+  .sidebar nav { grid-template-columns: repeat(2, 1fr); }
+  .student-main { padding-inline: var(--spacing-4); }
   .student { flex-direction: column; }
   .sidebar { position: static; width: 100%; height: auto; }
   .grid-2 { grid-template-columns: 1fr; }

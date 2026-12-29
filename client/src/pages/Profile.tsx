@@ -4,6 +4,7 @@ import MySkills from '../components/profile/MySkills';
 import { useAuth } from '../hooks/useAuth';
 import { profileService } from '../services/profile.service';
 import type { StudentProfile, UpdateStudentProfileRequest } from '../types/profile.types';
+import { getErrorMessage } from '../components/student/errors';
 import StudentLayout from '../components/student/StudentLayout';
 
 const years = ['الأولى', 'الثانية', 'الثالثة', 'الرابعة'];
@@ -16,11 +17,20 @@ const textFields = [
 
 const clean = (value: string | null) => value?.trim() || null;
 
+function isWebUrl(value: string) {
+  try {
+    return ['http:', 'https:'].includes(new URL(value).protocol);
+  } catch {
+    return false;
+  }
+}
+
 function Profile() {
   const { token } = useAuth();
   const [profile, setProfile] = useState<StudentProfile | null>(null);
   const [status, setStatus] = useState('');
   const [saving, setSaving] = useState(false);
+  const [errors, setErrors] = useState<Partial<Record<'gitHubUrl' | 'linkedInUrl', string>>>({});
 
   useEffect(() => {
     if (!token) return;
@@ -30,8 +40,8 @@ function Profile() {
       .then((data) => {
         if (!ignore) setProfile(data);
       })
-      .catch(() => {
-        if (!ignore) setStatus('تعذر تحميل البيانات.');
+      .catch((reason: unknown) => {
+        if (!ignore) setStatus(getErrorMessage(reason));
       });
     return () => {
       ignore = true;
@@ -39,14 +49,29 @@ function Profile() {
   }, [token]);
 
   if (!token) return <Navigate to="/login" replace />;
-  if (!profile) return <main className="profile container">{status || 'جاري التحميل...'}</main>;
+  if (!profile) {
+    return (
+      <StudentLayout name="طالب">
+        <p role="status">{status || 'جاري التحميل...'}</p>
+      </StudentLayout>
+    );
+  }
 
   const update = (changes: Partial<UpdateStudentProfileRequest>) => {
     setProfile({ ...profile, ...changes });
     setStatus('');
+    setErrors({});
   };
 
   const save = async () => {
+    const invalid: typeof errors = {};
+    for (const key of ['gitHubUrl', 'linkedInUrl'] as const) {
+      const value = clean(profile[key]);
+      if (value && !isWebUrl(value)) invalid[key] = 'اكتب لينك صحيح يبدأ بـ https://';
+    }
+    setErrors(invalid);
+    if (Object.keys(invalid).length > 0) return;
+
     setSaving(true);
     setStatus('');
     try {
@@ -64,8 +89,8 @@ function Profile() {
       );
       setProfile(data);
       setStatus('تم حفظ التعديلات.');
-    } catch {
-      setStatus('تعذر حفظ التعديلات، راجع البيانات.');
+    } catch (reason) {
+      setStatus(getErrorMessage(reason));
     } finally {
       setSaving(false);
     }
@@ -81,7 +106,11 @@ function Profile() {
         maxLength={type === 'text' ? 100 : undefined}
         value={profile[key] ?? ''}
         onChange={(e) => update({ [key]: e.target.value })}
+        aria-invalid={Boolean(key === 'gitHubUrl' || key === 'linkedInUrl' ? errors[key] : false)}
       />
+      {(key === 'gitHubUrl' || key === 'linkedInUrl') && errors[key] && (
+        <span className="field-error" role="alert">{errors[key]}</span>
+      )}
     </label>
   );
   const fullName = `${profile.firstName} ${profile.lastName}`;
@@ -98,6 +127,7 @@ function Profile() {
       </section>
 
       <form
+        noValidate
         onSubmit={(event) => {
           event.preventDefault();
           void save();

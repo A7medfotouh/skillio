@@ -4,6 +4,7 @@ import { useAuth } from '../hooks/useAuth';
 import { profileService } from '../services/profile.service';
 import type { StudentProfile } from '../types/profile.types';
 import StudentLayout from '../components/student/StudentLayout';
+import { getErrorMessage } from '../components/student/errors';
 import { activity, chats, groups, progress } from './home.sample';
 
 function Home() {
@@ -19,8 +20,8 @@ function Home() {
       .then((data) => {
         if (!ignore) setProfile(data);
       })
-      .catch(() => {
-        if (!ignore) setError('تعذر تحميل البيانات.');
+      .catch((reason: unknown) => {
+        if (!ignore) setError(getErrorMessage(reason));
       });
     return () => {
       ignore = true;
@@ -32,7 +33,7 @@ function Home() {
 
   return (
     <StudentLayout name={profile?.firstName ?? 'طالب'}>
-      <h1>أهلاً بيك، {profile?.firstName}</h1>
+      <h1>أهلاً بيك{profile ? `، ${profile.firstName}` : ''}</h1>
       <p>مكانك هنا تتابع تعلمك وتتواصل مع زمايلك وتكمل خطتك.</p>
       {error && <p role="alert">{error}</p>}
 
@@ -40,7 +41,7 @@ function Home() {
         <section className="card">
           <h2>التراك بتاعك</h2>
           <span className="badge">التراك الحالي</span>
-          <h3>{profile?.mainTrackName ?? 'لسه ما اخترتش تراك'}</h3>
+          <h3>{profile ? (profile.mainTrackName ?? 'لسه ما اخترتش تراك') : error ? 'غير متاح' : 'جاري التحميل...'}</h3>
           <Link className="btn-soft" to={trackId ? `/tracks/${trackId}` : '/tracks'}>عرض تفاصيل التراك ←</Link>
         </section>
         <section className="card">

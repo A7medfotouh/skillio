@@ -1,5 +1,6 @@
 import { useEffect, useState } from 'react';
 import { profileService } from '../../services/profile.service';
+import { getErrorMessage } from '../student/errors';
 import type { Skill, StudentSkill } from '../../types/profile.types';
 
 function MySkills({ token }: { token: string }) {
@@ -17,8 +18,8 @@ function MySkills({ token }: { token: string }) {
         setSkills(all);
         setMine(my);
       })
-      .catch(() => {
-        if (!ignore) setError('تعذر تحميل المهارات.');
+      .catch((reason: unknown) => {
+        if (!ignore) setError(getErrorMessage(reason));
       });
     return () => {
       ignore = true;
@@ -30,8 +31,8 @@ function MySkills({ token }: { token: string }) {
     setError('');
     try {
       await action();
-    } catch {
-      setError('تعذر تنفيذ العملية، حاول تاني.');
+    } catch (reason) {
+      setError(getErrorMessage(reason));
     } finally {
       setBusy(false);
     }
