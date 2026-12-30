@@ -21,3 +21,8 @@
 
 .about { position: relative; overflow: hidden; }
 .about-container { position: relative; }
+
+@media (max-width: 600px) {
+  .about svg { height: auto; }
+  .about text, .about text.big { font-size: 20px; }
+}
