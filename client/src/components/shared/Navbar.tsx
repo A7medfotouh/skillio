@@ -1,4 +1,5 @@
-﻿import { useState } from "react";
+﻿import logo from "../../assets/skillio-logo.png";
+import { useState } from "react";
 import { Link } from "react-router";
 import "./Navbar.css";
 
@@ -13,7 +14,7 @@ function Navbar() {
     <header className="navbar">
       <div className="navbar-container">
         <Link to="/" className="navbar-logo" onClick={closeMenu}>
-          <img src="/Skillio logo.png" alt="Skillio" />
+          <img src={logo} alt="Skillio" />
         </Link>
 
         <nav
@@ -24,17 +25,17 @@ function Navbar() {
             الرئيسية
           </Link>
 
-          <Link to="/tracks" onClick={closeMenu}>
+          <a href="/#tracks" onClick={closeMenu}>
             التراكات
-          </Link>
+          </a>
 
           <a href="#how-we-work" onClick={closeMenu}>
             إزاي بنشتغل
           </a>
 
-          <a href="#passion-test" onClick={closeMenu}>
+          <Link to="/Chooseyourtrack" onClick={closeMenu}>
             اختبار تحديد المسار
-          </a>
+          </Link>
         </nav>
 
         <div className="navbar-actions">
@@ -65,3 +66,4 @@ function Navbar() {
 }
 
 export default Navbar;
+

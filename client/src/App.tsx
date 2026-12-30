@@ -6,7 +6,6 @@ import Landing from "./pages/Landing";
 import LoginPage from "./pages/auth/LoginPage";
 import Signup from "./pages/Signup";
 import Home from "./pages/Home";
-import Tracks from "./pages/Tracks";
 import TrackDetails from "./pages/TrackDetails";
 import Profile from "./pages/Profile";
 import Groups from "./pages/Groups";
@@ -23,7 +22,6 @@ function App() {
           <Route path="/login" element={<LoginPage />} />
           <Route path="/signup" element={<Signup />} />
           <Route path="/home" element={<Home />} />
-          <Route path="/tracks" element={<Tracks />} />
           <Route path="/tracks/:id" element={<TrackDetails />} />
           <Route path="/profile" element={<Profile />} />
           <Route path="/groups" element={<Groups />} />

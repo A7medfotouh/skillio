@@ -1,4 +1,4 @@
-import { useEffect, useState } from 'react';
+﻿import { useEffect, useState } from 'react';
 import { Link, Navigate } from 'react-router';
 import { useAuth } from '../hooks/useAuth';
 import { profileService } from '../services/profile.service';
@@ -37,7 +37,7 @@ function Home() {
         <section className="home-card">
           <h2>التراك بتاعك</h2>
           <p>{profile.mainTrackName ?? 'لسه ما اخترتش تراك.'}</p>
-          <Link to={profile.mainTrackId ? `/tracks/${profile.mainTrackId}` : '/tracks'}>
+          <Link to={profile.mainTrackId ? `/tracks/${profile.mainTrackId}` : '/profile'}>
             {profile.mainTrackId ? 'عرض تفاصيل التراك' : 'اكتشف التراكات'}
           </Link>
         </section>
