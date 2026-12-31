@@ -30,8 +30,12 @@ public class RegisterRequest
     public string? University { get; set; }
 
     [Url]
+    [RegularExpression(@"^https://(www\.)?linkedin\.com/.+$",
+        ErrorMessage = "يجب إدخال رابط LinkedIn صحيح يبدأ بـ https://linkedin.com/")]
     public string? LinkedInUrl { get; set; }
 
     [Url]
+    [RegularExpression(@"^https://(www\.)?github\.com/.+$",
+        ErrorMessage = "يجب إدخال رابط GitHub صحيح يبدأ بـ https://github.com/")]
     public string? GitHubUrl { get; set; }
 }
