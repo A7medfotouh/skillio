@@ -1,11 +1,11 @@
-
-
-import Navbar from "../components/shared/Navbar";
+﻿import Navbar from "../components/shared/Navbar";
 import Hero from "../components/landing/Hero";
 import TechMarquee from "../components/landing/TechMarquee";
-import TracksExplorer from "../components/landing/TracksExplorer";
-import ChooseYourTrack from "./Chooseyourtrack";
-import Howweworks from "./Howweworks";
+import About from "../components/landing/About";
+import Steps from "../components/landing/Steps";
+import Tracks from "../components/landing/Tracks";
+import Community from "../components/landing/Community";
+import Closing from "../components/landing/Closing";
 
 function Landing() {
   return (
@@ -14,21 +14,14 @@ function Landing() {
 
       <main>
         <Hero />
-
         <TechMarquee />
-
-        <section id="tracks">
-          <TracksExplorer />
-        </section>
-
-        <section id="how-we-work">
-          <Howweworks/>
-        </section>
-
-        <section id="passion-test">
-          <ChooseYourTrack />
-        </section>
+        <About />
+        <Steps />
+        <Tracks />
+        <Community />
       </main>
+
+      <Closing />
     </>
   );
 }

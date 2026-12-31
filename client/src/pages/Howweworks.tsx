@@ -1,4 +1,4 @@
-
+﻿
 
 import { Link } from "react-router";
 import "./Howweworks.css";
@@ -76,7 +76,7 @@ function HowWeWork() {
               وتحدد طريقك، وتمشي خطوة بخطوة لحد ما تحقق هدفك.
             </p>
 
-            <Link to="/tracks" className="how-primary-btn">
+            <Link to="/login" className="how-primary-btn">
               اكتشف التراكات
               <span>↗</span>
             </Link>
@@ -247,7 +247,7 @@ function HowWeWork() {
               اختار التراك بتاعك وابدأ رحلتك مع Skillio النهارده.
             </p>
 
-            <Link to="/tracks" className="how-primary-btn">
+            <Link to="/login" className="how-primary-btn">
               Start Your Journey
               <span>↗</span>
             </Link>

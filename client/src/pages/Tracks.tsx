@@ -1,17 +1,13 @@
-
-import Navbar from "../components/shared/Navbar";
+﻿import Navbar from "../components/shared/Navbar";
 import TracksExplorer from "../components/landing/TracksExplorer";
 
-function Tracks() {
+export default function Tracks() {
   return (
     <>
       <Navbar />
-
       <main>
         <TracksExplorer />
       </main>
     </>
   );
 }
-
-export default Tracks;
