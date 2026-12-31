@@ -115,12 +115,16 @@ export default function ForgotPasswordPage() {
     event.preventDefault();
     if (isLoading) return;
 
-    if (!code.trim()) return setError('اكتب كود التحقق.');
+    if (!/^\d{6}$/.test(code.trim())) {
+      return setError('كود التحقق يجب أن يتكون من 6 أرقام.');
+    }
+
     if (!PASSWORD_PATTERN.test(newPassword)) {
       return setError(
         'كلمة المرور لازم 8 أحرف على الأقل، وفيها حرف كبير وحرف صغير ورقم.'
       );
     }
+
     if (newPassword !== confirmPassword) {
       return setError('كلمتا المرور غير متطابقتين.');
     }
@@ -162,10 +166,15 @@ export default function ForgotPasswordPage() {
         </p>
 
         {notice && step === 'reset' && (
-          <p className="forgot-alert success" role="status">{notice}</p>
+          <p className="forgot-alert success" role="status">
+            {notice}
+          </p>
         )}
+
         {error && (
-          <p className="forgot-alert error" role="alert">{error}</p>
+          <p className="forgot-alert error" role="alert">
+            {error}
+          </p>
         )}
 
         {step === 'email' && (
@@ -216,21 +225,25 @@ export default function ForgotPasswordPage() {
                 />
               </div>
             </div>
+
             <PasswordField
               id="new-password"
               label="كلمة المرور الجديدة"
               value={newPassword}
               onChange={setNewPassword}
             />
+
             <PasswordField
               id="confirm-password"
               label="تأكيد كلمة المرور"
               value={confirmPassword}
               onChange={setConfirmPassword}
             />
+
             <button className="forgot-submit" disabled={isLoading}>
               {isLoading ? 'جارٍ الحفظ...' : 'تغيير كلمة المرور'}
             </button>
+
             <button
               type="button"
               className="forgot-retry"
