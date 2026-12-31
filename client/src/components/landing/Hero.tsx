@@ -1,4 +1,4 @@
-import { Link } from "react-router";
+﻿import { Link } from "react-router";
 import heroImage from "../../assets/hero.png";
 import "./Hero.css";
 
@@ -28,9 +28,9 @@ function Hero() {
               <span className="button-arrow">↖</span>
             </Link>
 
-            <Link to="/tracks" className="hero-secondary-button">
+            <a href="#tracks" className="hero-secondary-button">
               شوف التراكات
-            </Link>
+            </a>
           </div>
         </div>
 

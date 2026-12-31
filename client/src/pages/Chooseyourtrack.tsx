@@ -1,4 +1,4 @@
-
+﻿
 import { useState } from "react";
 import { Link } from "react-router";
 import "./Chooseyourtrack.css";
@@ -21,7 +21,7 @@ const tracks: Record<
     icon: "🌐",
     description:
       "أنت بتحب الإبداع وبناء واجهات المواقع، وبتستمتع إنك تشوف أفكارك بتتحول لحاجة حقيقية قدامك.",
-    route: "/tracks",
+    route: "/login",
   },
   mobile: {
     name: "Mobile Development",
@@ -29,7 +29,7 @@ const tracks: Record<
     icon: "📱",
     description:
       "أنت مهتم ببناء تطبيقات يستخدمها الناس يوميًا، وبتحب تجربة تطوير منتجات تفاعلية للموبايل.",
-    route: "/tracks",
+    route: "/login",
   },
   ai: {
     name: "AI & Machine Learning",
@@ -37,7 +37,7 @@ const tracks: Record<
     icon: "🤖",
     description:
       "أنت بتحب التكنولوجيا الذكية، وتجربة أفكار تخلي الكمبيوتر يتعلم ويحل مشكلات بطريقة ذكية.",
-    route: "/tracks",
+    route: "/login",
   },
   data: {
     name: "Data Science",
@@ -45,7 +45,7 @@ const tracks: Record<
     icon: "📊",
     description:
       "أنت بتحب الأرقام والتحليل واكتشاف الأنماط، وبتستمتع إنك تحول البيانات لمعلومات مفيدة.",
-    route: "/tracks",
+    route: "/login",
   },
   cyber: {
     name: "Cyber Security",
@@ -53,7 +53,7 @@ const tracks: Record<
     icon: "🔐",
     description:
       "أنت بتحب التفكير التحليلي وحل الألغاز، وتهتم بفهم الأنظمة واكتشاف نقاط الضعف وحمايتها.",
-    route: "/tracks",
+    route: "/login",
   },
 };
 
