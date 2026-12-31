@@ -12,7 +12,7 @@ export function buildRegisterRequest(data: SignUpData): RegisterRequest {
     lastName: data.lastName.trim(),
     email: data.email.trim(),
     password: data.password,
-    academicYear ? Number(academicYear) : null,
+    academicYear: academicYear ? Number(academicYear) : null,
     faculty: data.faculty.trim() || null,
     university: data.university.trim() || null,
     linkedInUrl: data.linkedinUrl.trim() || null,
