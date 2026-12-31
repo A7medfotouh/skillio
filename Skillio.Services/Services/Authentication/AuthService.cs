@@ -62,7 +62,7 @@ public class AuthService : IAuthService
 
         try
         {
-            var profile = new StudentProfile
+            var profile = new Skillio.Data.Entities.StudentProfile
             {
                 UserId = user.Id,
                 AcademicYear = request.AcademicYear,
