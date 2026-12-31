@@ -1,4 +1,5 @@
-﻿using Microsoft.AspNetCore.Identity;
+using Microsoft.AspNetCore.Identity;
+using Skillio.Data.Context;
 using Skillio.Data.Entities;
 using Skillio.Data.Enums;
 using Skillio.Services.DTOs.Authentication;
@@ -10,17 +11,20 @@ namespace Skillio.Services.Services.Authentication;
 public class AuthService : IAuthService
 {
     private readonly UserManager<User> _userManager;
+    private readonly AppDbContext _context;
     private readonly IEmailCodeService _emailCodeService;
     private readonly IEmailService _emailService;
     private readonly IJwtTokenService _jwtTokenService;
 
     public AuthService(
         UserManager<User> userManager,
+        AppDbContext context,
         IEmailCodeService emailCodeService,
         IEmailService emailService,
         IJwtTokenService jwtTokenService)
     {
         _userManager = userManager;
+        _context = context;
         _emailCodeService = emailCodeService;
         _emailService = emailService;
         _jwtTokenService = jwtTokenService;
@@ -54,6 +58,20 @@ public class AuthService : IAuthService
             var errors = string.Join(" ", result.Errors.Select(e => e.Description));
             throw new BusinessException(errors);
         }
+
+        var profile = new StudentProfile
+        {
+            UserId = user.Id,
+            AcademicYear = request.AcademicYear,
+            Faculty = NormalizeOptional(request.Faculty),
+            University = NormalizeOptional(request.University),
+            LinkedInUrl = NormalizeOptional(request.LinkedInUrl),
+            GitHubUrl = NormalizeOptional(request.GitHubUrl),
+            UpdatedAt = DateTime.UtcNow
+        };
+
+        _context.StudentProfiles.Add(profile);
+        await _context.SaveChangesAsync();
 
         var code = await _emailCodeService.GenerateCodeAsync(
             user.Id, CodePurpose.VerifyEmail);
@@ -176,5 +194,10 @@ public class AuthService : IAuthService
         await _emailCodeService.ConsumeCodeAsync(
             user.Id,
             CodePurpose.ResetPassword);
+    }
+
+    private static string? NormalizeOptional(string? value)
+    {
+        return string.IsNullOrWhiteSpace(value) ? null : value.Trim();
     }
 }
