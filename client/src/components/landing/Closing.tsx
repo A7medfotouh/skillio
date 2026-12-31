@@ -1,4 +1,4 @@
-﻿import logo from "../../assets/skillio-logo.png";
+import logo from "../../assets/skillio-logo.png";
 import { Link } from "react-router";
 import "./Closing.css";
 
@@ -20,10 +20,10 @@ function Closing() {
           <div className="footer-top">
             <img src={logo} alt="Skillio" />
             <nav>
-              <a href="#hero">الرئيسية</a>
-              <a href="#about">عن Skillio</a>
-              <a href="#how-we-work">إزاي بنشتغل</a>
-              <a href="#tracks">التراكات</a>
+              <Link to="/#hero">الرئيسية</Link>
+              <Link to="/#about">عن Skillio</Link>
+              <Link to="/#how-we-work">إزاي بنشتغل</Link>
+              <Link to="/#tracks">التراكات</Link>
               <Link to="/login">دخول</Link>
             </nav>
           </div>

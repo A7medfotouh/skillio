@@ -1,14 +1,11 @@
-﻿import logo from "../../assets/skillio-logo.png";
 import { useState } from "react";
 import { Link } from "react-router";
+import logo from "../../assets/skillio-logo.png";
 import "./Navbar.css";
 
 function Navbar() {
   const [menuOpen, setMenuOpen] = useState(false);
-
-  const closeMenu = () => {
-    setMenuOpen(false);
-  };
+  const closeMenu = () => setMenuOpen(false);
 
   return (
     <header className="navbar">
@@ -17,32 +14,15 @@ function Navbar() {
           <img src={logo} alt="Skillio" />
         </Link>
 
-        <nav
-          className={`navbar-links ${menuOpen ? "active" : ""}`}
-          aria-label="القائمة الرئيسية"
-        >
-          <Link to="/" className="active" onClick={closeMenu}>
-            الرئيسية
-          </Link>
-
-          <a href="/#tracks" onClick={closeMenu}>
-            التراكات
-          </a>
-
-          <a href="#how-we-work" onClick={closeMenu}>
-            إزاي بنشتغل
-          </a>
-
-          <Link to="/Chooseyourtrack" onClick={closeMenu}>
-            اختبار تحديد المسار
-          </Link>
+        <nav className={`navbar-links ${menuOpen ? "active" : ""}`} aria-label="القائمة الرئيسية">
+          <Link to="/#hero" onClick={closeMenu}>الرئيسية</Link>
+          <Link to="/#about" onClick={closeMenu}>عن Skillio</Link>
+          <Link to="/#how-we-work" onClick={closeMenu}>إزاي بنشتغل</Link>
+          <Link to="/#tracks" onClick={closeMenu}>التراكات</Link>
         </nav>
 
         <div className="navbar-actions">
-          <Link to="/login" className="navbar-login" onClick={closeMenu}>
-            سجّل دخولك
-          </Link>
-
+          <Link to="/login" className="navbar-login" onClick={closeMenu}>سجّل دخولك</Link>
           <Link to="/signup" className="navbar-signup" onClick={closeMenu}>
             <span>↖</span>
             ابدأ دلوقتي
@@ -66,4 +46,3 @@ function Navbar() {
 }
 
 export default Navbar;
-
