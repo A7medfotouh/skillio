@@ -26,6 +26,8 @@ export default function SignUpPage() {
   const [serverError, setServerError] = useState('');
   const [isLoading, setIsLoading] = useState(false);
   const [registered, setRegistered] = useState('');
+  const [registrationMessage, setRegistrationMessage] = useState('');
+  const [verificationEmailSent, setVerificationEmailSent] = useState(true);
 
   const handleChange: ChangeField = (field, value) => {
     setData((current) => ({ ...current, [field]: value }));
@@ -62,7 +64,9 @@ export default function SignUpPage() {
     setIsLoading(true);
     setServerError('');
     try {
-      await authService.register(payload);
+      const response = await authService.register(payload);
+      setRegistrationMessage(response.message);
+      setVerificationEmailSent(response.verificationEmailSent);
       setRegistered(snapshot);
       setStep(3);
     } catch (caught) {
@@ -120,6 +124,8 @@ export default function SignUpPage() {
         {step === 3 && (
           <VerifyStep
             email={data.email.trim()}
+            initialMessage={registrationMessage}
+            initialResendAvailable={!verificationEmailSent}
             onEditEmail={() => setStep(1)}
             onBack={() => setStep(2)}
           />
