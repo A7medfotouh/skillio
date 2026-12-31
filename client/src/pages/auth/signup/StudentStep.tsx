@@ -2,8 +2,6 @@ import { SelectField, TextField } from './fields';
 import { Icon } from './icons';
 import {
   ACADEMIC_YEARS,
-  FACULTIES,
-  UNIVERSITIES,
   type ChangeField,
   type FieldErrors,
   type SignUpData,
@@ -32,24 +30,23 @@ export function StudentStep({
     >
       <h1>عرفنا عليك أكتر</h1>
 
-      <SelectField
+      <TextField
         id="university"
         label="الجامعة"
-        placeholder="اختار جامعتك"
-        options={UNIVERSITIES}
+        placeholder="اكتب اسم جامعتك"
+        autoComplete="organization"
         value={data.university}
         error={errors.university}
-        onChange={(value) => onChange('university', value)}
+        onChange={(e) => onChange('university', e.target.value)}
       />
       <div className="su-row">
-        <SelectField
+        <TextField
           id="faculty"
           label="الكلية"
-          placeholder="اختار كليتك"
-          options={FACULTIES}
+          placeholder="اكتب اسم كليتك"
           value={data.faculty}
           error={errors.faculty}
-          onChange={(value) => onChange('faculty', value)}
+          onChange={(e) => onChange('faculty', e.target.value)}
         />
         <SelectField
           id="academicYear"
