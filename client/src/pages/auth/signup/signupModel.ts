@@ -49,10 +49,15 @@ export function validateAccount(data: SignUpData): FieldErrors {
   else if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email.trim()))
     errors.email = 'صيغة البريد الإلكتروني غير صحيحة';
 
-  // TODO: طابق قواعد كلمة المرور مع الباك إند
-  if (data.password.length < 8) errors.password = 'كلمة المرور 8 أحرف على الأقل';
-  else if (!/\p{L}/u.test(data.password) || !/\d/.test(data.password))
-    errors.password = 'استخدم حرف واحد ورقم واحد على الأقل';
+  if (data.password.length < 8) {
+    errors.password = 'كلمة المرور 8 أحرف على الأقل';
+  } else if (
+    !/[A-Z]/.test(data.password) ||
+    !/[a-z]/.test(data.password) ||
+    !/\d/.test(data.password)
+  ) {
+    errors.password = 'استخدم حرفًا كبيرًا وحرفًا صغيرًا ورقمًا على الأقل';
+  }
 
   if (!data.confirmPassword) errors.confirmPassword = 'أعد كتابة كلمة المرور';
   else if (data.confirmPassword !== data.password)
