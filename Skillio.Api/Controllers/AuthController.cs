@@ -1,4 +1,4 @@
-﻿using Microsoft.AspNetCore.Authorization;
+using Microsoft.AspNetCore.Authorization;
 using Microsoft.AspNetCore.Mvc;
 using Skillio.Services.DTOs.Authentication;
 using Skillio.Services.Interfaces.Authentication;
@@ -32,6 +32,18 @@ public class AuthController : ControllerBase
         return Ok(new
         {
             message = "تم تفعيل البريد الإلكتروني بنجاح."
+        });
+    }
+
+    [HttpPost("resend-verification-code")]
+    public async Task<IActionResult> ResendVerificationCode(
+        ResendVerificationCodeRequest request)
+    {
+        await _authService.ResendVerificationCodeAsync(request);
+
+        return Ok(new
+        {
+            message = "إذا كان الحساب موجودًا وغير مفعل، فسيتم إرسال كود جديد."
         });
     }
 

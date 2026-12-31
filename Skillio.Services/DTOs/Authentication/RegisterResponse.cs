@@ -7,4 +7,6 @@ public class RegisterResponse
     public string Email { get; set; } = string.Empty;
 
     public bool RequiresEmailVerification { get; set; } = true;
+
+    public bool VerificationEmailSent { get; set; }
 }

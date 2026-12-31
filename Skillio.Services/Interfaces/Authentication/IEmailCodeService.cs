@@ -8,5 +8,7 @@ public interface IEmailCodeService
 
     Task<bool> VerifyCodeAsync(string userId, CodePurpose purpose, string code);
 
+    Task<DateTime?> GetCodeCreatedAtAsync(string userId, CodePurpose purpose);
+
     Task ConsumeCodeAsync(string userId, CodePurpose purpose);
 }

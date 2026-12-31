@@ -94,6 +94,16 @@ public class EmailCodeService : IEmailCodeService
         return true;
     }
 
+    public async Task<DateTime?> GetCodeCreatedAtAsync(
+        string userId,
+        CodePurpose purpose)
+    {
+        return await _context.EmailCodes
+            .Where(item => item.UserId == userId && item.Purpose == purpose)
+            .Select(item => (DateTime?)item.CreatedAt)
+            .FirstOrDefaultAsync();
+    }
+
     public async Task ConsumeCodeAsync(
         string userId,
         CodePurpose purpose)

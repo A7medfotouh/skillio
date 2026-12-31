@@ -1,8 +1,9 @@
-﻿import { api } from './api';
+import { api } from './api';
 import type {
   RegisterRequest,
   RegisterResponse,
   VerifyEmailRequest,
+  ResendVerificationCodeRequest,
   LoginRequest,
   AuthTokenResponse,
   ForgotPasswordRequest,
@@ -16,6 +17,9 @@ export const authService = {
 
   verifyEmail: (data: VerifyEmailRequest) =>
     api.post<ApiMessageResponse>('/Auth/verify-email', data),
+
+  resendVerificationCode: (data: ResendVerificationCodeRequest) =>
+    api.post<ApiMessageResponse>('/Auth/resend-verification-code', data),
 
   login: (data: LoginRequest) =>
     api.post<AuthTokenResponse>('/Auth/login', data),
