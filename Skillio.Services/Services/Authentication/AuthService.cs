@@ -1,5 +1,4 @@
 using Microsoft.AspNetCore.Identity;
-using Microsoft.EntityFrameworkCore;
 using Skillio.Data.Context;
 using Skillio.Data.Entities;
 using Skillio.Data.Enums;
