@@ -34,10 +34,12 @@ export const INITIAL_DATA: SignUpData = {
   linkedinUrl: '',
 };
 
-// TODO: املأ القوائم من مصدر الباك إند (القيم غير موجودة في الديزاين أو الـ Context)
-export const UNIVERSITIES: readonly SelectOption[] = [];
-export const FACULTIES: readonly SelectOption[] = [];
-export const ACADEMIC_YEARS: readonly SelectOption[] = [];
+export const ACADEMIC_YEARS: readonly SelectOption[] = [
+  { value: '1', label: 'الفرقة الأولى' },
+  { value: '2', label: 'الفرقة الثانية' },
+  { value: '3', label: 'الفرقة الثالثة' },
+  { value: '4', label: 'الفرقة الرابعة' },
+];
 
 export function validateAccount(data: SignUpData): FieldErrors {
   const errors: FieldErrors = {};
@@ -81,11 +83,8 @@ function isProfileUrl(value: string, host: string): boolean {
 export function validateStudent(data: SignUpData): FieldErrors {
   const errors: FieldErrors = {};
 
-  // الحقل إجباري فقط لو قائمته فيها اختيارات
-  if (UNIVERSITIES.length && !data.university) errors.university = 'اختار جامعتك';
-  if (FACULTIES.length && !data.faculty) errors.faculty = 'اختار كليتك';
-  if (ACADEMIC_YEARS.length && !data.academicYear)
-    errors.academicYear = 'اختار سنتك الدراسية';
+  if (data.academicYear && !['1', '2', '3', '4'].includes(data.academicYear))
+    errors.academicYear = 'اختار سنة دراسية صحيحة';
 
   if (data.githubUrl && !isProfileUrl(data.githubUrl.trim(), 'github.com'))
     errors.githubUrl = 'اكتب رابط GitHub يبدأ بـ https://github.com/';
