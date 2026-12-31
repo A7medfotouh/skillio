@@ -1,4 +1,4 @@
-import { useRef, useState } from 'react';
+import { useEffect, useRef, useState } from 'react';
 import { useNavigate } from 'react-router';
 import { authService } from '../../../services/auth.service';
 import { Icon } from './icons';
@@ -12,6 +12,7 @@ interface VerifyStepProps {
 }
 
 const CODE_LENGTH = 6;
+const RESEND_COOLDOWN_SECONDS = 60;
 
 // يدعم الأرقام العربية من كيبورد الموبايل
 function toDigits(value: string): string {
@@ -27,6 +28,17 @@ export function VerifyStep({ email, onEditEmail, onBack }: VerifyStepProps) {
   const [error, setError] = useState('');
   const [notice, setNotice] = useState('');
   const [isLoading, setIsLoading] = useState(false);
+  const [isResending, setIsResending] = useState(false);
+  const [resendSeconds, setResendSeconds] = useState(RESEND_COOLDOWN_SECONDS);
+
+  useEffect(() => {
+    if (resendSeconds <= 0) return;
+    const timer = window.setTimeout(
+      () => setResendSeconds((seconds) => Math.max(0, seconds - 1)),
+      1000,
+    );
+    return () => window.clearTimeout(timer);
+  }, [resendSeconds]);
 
   function handleChange(index: number, raw: string) {
     const digits = toDigits(raw);
@@ -58,11 +70,6 @@ export function VerifyStep({ email, onEditEmail, onBack }: VerifyStepProps) {
     }
 
     const payload = buildVerifyEmailRequest(email, value);
-    if (!payload) {
-      setError('ربط التأكيد لسه ما اكتملش (TODO في signupPayload.ts).');
-      return;
-    }
-
     setIsLoading(true);
     setError('');
     try {
@@ -72,6 +79,26 @@ export function VerifyStep({ email, onEditEmail, onBack }: VerifyStepProps) {
       setError(toErrorMessage(caught));
     } finally {
       setIsLoading(false);
+    }
+  }
+
+  async function handleResend() {
+    if (isResending || resendSeconds > 0) return;
+
+    setIsResending(true);
+    setError('');
+    setNotice('');
+    try {
+      const response = await authService.resendVerificationCode({ email });
+      setNotice(response.message || 'لو الحساب موجود وغير مفعل، هنبعتلك كود جديد.');
+      setResendSeconds(RESEND_COOLDOWN_SECONDS);
+      setCode(Array(CODE_LENGTH).fill(''));
+      inputs.current[0]?.focus();
+    } catch (caught) {
+      setError(toErrorMessage(caught));
+      // Keep the button available after a server-side failure.
+    } finally {
+      setIsResending(false);
     }
   }
 
@@ -128,13 +155,17 @@ export function VerifyStep({ email, onEditEmail, onBack }: VerifyStepProps) {
         <button
           type="button"
           className="su-link"
-          // TODO: اربط endpoint إعادة الإرسال ومدة الانتظار لما يتوفروا
-          onClick={() => setNotice('إعادة إرسال الكود غير متاحة حالياً.')}
+          onClick={() => void handleResend()}
+          disabled={isResending || resendSeconds > 0}
         >
-          إعادة إرسال الكود
+          {isResending
+            ? 'جارٍ إرسال الكود...'
+            : resendSeconds > 0
+              ? `إعادة الإرسال بعد ${resendSeconds} ثانية`
+              : 'إعادة إرسال الكود'}
         </button>
       </div>
-      <small>تقدر تطلب إعادة إرسال الكود بعد انتهاء فترة الانتظار.</small>
+
       {notice && <small role="status">{notice}</small>}
 
       {error && (
@@ -150,7 +181,7 @@ export function VerifyStep({ email, onEditEmail, onBack }: VerifyStepProps) {
         type="button"
         className="su-link su-back"
         onClick={onBack}
-        disabled={isLoading}
+        disabled={isLoading || isResending}
       >
         <Icon name="arrowRight" /> الرجوع لتعديل البيانات
       </button>
