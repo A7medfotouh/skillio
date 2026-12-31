@@ -19,4 +19,19 @@ public class RegisterRequest
     [Required]
     [MinLength(8)]
     public string Password { get; set; } = string.Empty;
+
+    [Range(1, 4)]
+    public int? AcademicYear { get; set; }
+
+    [MaxLength(100)]
+    public string? Faculty { get; set; }
+
+    [MaxLength(100)]
+    public string? University { get; set; }
+
+    [Url]
+    public string? LinkedInUrl { get; set; }
+
+    [Url]
+    public string? GitHubUrl { get; set; }
 }
