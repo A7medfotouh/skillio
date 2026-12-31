@@ -93,7 +93,8 @@ public class AuthService : IAuthService
                 ? "تم إنشاء الحساب بنجاح. برجاء التحقق من بريدك الإلكتروني."
                 : "تم إنشاء الحساب، لكن تعذر إرسال كود التأكيد حاليًا. يمكنك طلب إرساله مرة أخرى.",
             Email = email,
-            RequiresEmailVerification = true
+            RequiresEmailVerification = true,
+            VerificationEmailSent = emailSent
         };
     }
 
