@@ -8,6 +8,8 @@ public interface IAuthService
 
     Task VerifyEmailAsync(VerifyEmailRequest request);
 
+    Task ResendVerificationCodeAsync(ResendVerificationCodeRequest request);
+
     Task<AuthTokenResponse> LoginAsync(LoginRequest request);
 
     Task ForgotPasswordAsync(ForgotPasswordRequest request);
