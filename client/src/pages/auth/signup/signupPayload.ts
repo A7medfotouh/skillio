@@ -5,12 +5,18 @@ import type {
 import type { SignUpData } from './signupModel';
 
 export function buildRegisterRequest(data: SignUpData): RegisterRequest {
-  // TODO: لو الباك إند بيقبل بيانات الطالب (الجامعة/الكلية/السنة/الروابط) في endpoint منفصل بعد التسجيل، اربطها هنا.
+  const academicYear = data.academicYear.trim();
+
   return {
     firstName: data.firstName.trim(),
     lastName: data.lastName.trim(),
     email: data.email.trim(),
     password: data.password,
+    academicYear ? Number(academicYear) : null,
+    faculty: data.faculty.trim() || null,
+    university: data.university.trim() || null,
+    linkedInUrl: data.linkedinUrl.trim() || null,
+    gitHubUrl: data.githubUrl.trim() || null,
   };
 }
 
