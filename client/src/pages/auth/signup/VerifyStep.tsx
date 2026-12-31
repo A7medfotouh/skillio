@@ -7,6 +7,8 @@ import { buildVerifyEmailRequest } from './signupPayload';
 
 interface VerifyStepProps {
   email: string;
+  initialMessage: string;
+  initialResendAvailable: boolean;
   onEditEmail: () => void;
   onBack: () => void;
 }
@@ -21,15 +23,17 @@ function toDigits(value: string): string {
     .replace(/\D/g, '');
 }
 
-export function VerifyStep({ email, onEditEmail, onBack }: VerifyStepProps) {
+export function VerifyStep({ email, initialMessage, initialResendAvailable, onEditEmail, onBack }: VerifyStepProps) {
   const navigate = useNavigate();
   const inputs = useRef<(HTMLInputElement | null)[]>([]);
   const [code, setCode] = useState<string[]>(() => Array(CODE_LENGTH).fill(''));
   const [error, setError] = useState('');
-  const [notice, setNotice] = useState('');
+  const [notice, setNotice] = useState(initialMessage);
   const [isLoading, setIsLoading] = useState(false);
   const [isResending, setIsResending] = useState(false);
-  const [resendSeconds, setResendSeconds] = useState(RESEND_COOLDOWN_SECONDS);
+  const [resendSeconds, setResendSeconds] = useState(
+    initialResendAvailable ? 0 : RESEND_COOLDOWN_SECONDS,
+  );
 
   useEffect(() => {
     if (resendSeconds <= 0) return;
