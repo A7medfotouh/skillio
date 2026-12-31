@@ -21,6 +21,10 @@ export interface VerifyEmailRequest {
   code: string;
 }
 
+export interface ResendVerificationCodeRequest {
+  email: string;
+}
+
 export interface LoginRequest {
   email: string;
   password: string;
