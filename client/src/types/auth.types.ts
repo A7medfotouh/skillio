@@ -1,8 +1,13 @@
-﻿export interface RegisterRequest {
+export interface RegisterRequest {
   firstName: string;
   lastName: string;
   email: string;
   password: string;
+  academicYear: number | null;
+  faculty: string | null;
+  university: string | null;
+  linkedInUrl: string | null;
+  gitHubUrl: string | null;
 }
 
 export interface RegisterResponse {
