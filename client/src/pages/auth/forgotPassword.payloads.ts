@@ -1,3 +1,4 @@
+
 import type {
   ForgotPasswordRequest,
   ResetPasswordRequest,
@@ -11,15 +12,17 @@ export interface ResetFormValues {
 }
 
 export function toForgotPasswordRequest(email: string): ForgotPasswordRequest {
-  // TODO: رجّع object بأسماء الحقول الفعلية من ForgotPasswordRequest
-  void email;
-  throw new Error('TODO: اربط حقول ForgotPasswordRequest');
+  return {
+    email: email.trim(),
+  };
 }
 
 export function toResetPasswordRequest(
   values: ResetFormValues
 ): ResetPasswordRequest {
-  // TODO: رجّع object بأسماء الحقول الفعلية من ResetPasswordRequest
-  void values;
-  throw new Error('TODO: اربط حقول ResetPasswordRequest');
+  return {
+    email: values.email.trim(),
+    code: values.code.trim(),
+    newPassword: values.newPassword,
+  };
 }
