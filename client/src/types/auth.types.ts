@@ -14,6 +14,7 @@ export interface RegisterResponse {
   message: string;
   email: string;
   requiresEmailVerification: boolean;
+  verificationEmailSent: boolean;
 }
 
 export interface VerifyEmailRequest {
